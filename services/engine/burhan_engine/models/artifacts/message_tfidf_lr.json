@@ -1,0 +1,429 @@
+{
+  "name": "message_tfidf_lr",
+  "version": "msg-tfidf-lr-2026-11-10",
+  "algorithm": "tfidf_char_word_logistic_regression",
+  "algorithm_version": "1.9.1",
+  "normalizer": "msg-norm-2",
+  "calibration": "sigmoid",
+  "threshold": 0.392558,
+  "C": 4.0,
+  "c_grid_scores": [
+    {
+      "C": 1.0,
+      "val_pr_auc": 0.9905
+    },
+    {
+      "C": 4.0,
+      "val_pr_auc": 0.992
+    },
+    {
+      "C": 16.0,
+      "val_pr_auc": 0.992
+    }
+  ],
+  "vocabulary": {
+    "char": 300000,
+    "word": 150000
+  },
+  "char_max_features": 300000,
+  "word_max_features": 150000,
+  "min_df": 2,
+  "size_attempts": [
+    {
+      "char_max_features": 300000,
+      "word_max_features": 150000,
+      "bytes": 8242774
+    }
+  ],
+  "artifact_bytes": 8242774,
+  "trained_at": "2026-11-10T07:39:08+04:00",
+  "data_dir": "data/processed/messages",
+  "data_manifest_sha256": "1dda81d1b40273d5edb6b489095f71216e692b667fded17cbbf2180df1d419f1",
+  "manifest_summary": {
+    "notes": [
+      "Description: Arabic and English scam-message classification data for Burhan Model B.",
+      "Split method: Hand-written synthetic rows split by family (the messages_v1 hold-out is pinned; new families get about 20 percent of scam and of legit families to test, 10 percent to val); public rows 80/10/10 by near-duplicate cluster, stratified by source and label; UCI-derived sources train only, except a te..."
+    ],
+    "sources": [
+      [
+        "Burhan hand-written synthetic scam messages (English)",
+        "n/a (synthetic, written for this project)",
+        "data/synthetic/messages/scam_en_school_fee_r.jsonl (round 1, each message written by hand), scam_en_gov_impersonation_r2.jsonl and scam_en_fee_refund_finance_dept.jsonl (round 2, written for this p..."
+      ],
+      [
+        "Burhan hand-written synthetic scam messages (Arabic)",
+        "n/a (synthetic, written for this project)",
+        "data/synthetic/messages/scam_ar_mirror_families.jsonl, scam_ar_gov_impersonation_r2.jsonl and scam_ar_fee_refund_finance_dept.jsonl (written for this project as compositional templates)"
+      ],
+      [
+        "Burhan hand-written synthetic legitimate messages (English)",
+        "n/a (synthetic, written for this project)",
+        "data/synthetic/messages/legit_en_otp_code_pla.jsonl and legit_en_telecom_mont.jsonl (round 1, each message written by hand) and legit_en_transactional_r2.jsonl (round 2, compositional templates)"
+      ],
+      [
+        "Burhan hand-written synthetic legitimate messages (Arabic)",
+        "n/a (synthetic, written for this project)",
+        "data/synthetic/messages/legit_ar_otp_code_pla.jsonl and legit_ar_telecom_mont.jsonl (round 1) and legit_ar_transactional_r2.jsonl (round 2, compositional templates)"
+      ],
+      [
+        "Arabic SMS spam data (Alsantali)",
+        "GPL-3.0 (repo)",
+        "https://github.com/KhalidAlsantali/Arabic-SMS-Spam-Data"
+      ],
+      [
+        "Arabic text spam detection (HosamMukhairez)",
+        "unknown (no licence file)",
+        "https://github.com/HosamMukhairez/Arabic-Text-Spam-Detection"
+      ],
+      [
+        "Arabic spam and ham tweets (Kaddoura and Henno 2024)",
+        "CC BY 4.0 (Mendeley)",
+        "https://data.mendeley.com/datasets/86x733xkb8"
+      ],
+      [
+        "Arabic spam and ham tweets labeled (Alzobudi)",
+        "CC0: Public Domain (Kaggle listing)",
+        "https://www.kaggle.com/datasets/mohammedalialzobudi/arabic-spam-and-ham-tweets-labeled"
+      ],
+      [
+        "Arabic low-quality tweets and accounts (Alharthi et al. 2021)",
+        "unknown (no licence file)",
+        "https://github.com/ReemAlharthi/Arabic-Low-Quality-Tweets-and-Accounts-Dataset"
+      ],
+      [
+        "Scam religious detection (abdessamad-bourkibate)",
+        "MIT (HF card)",
+        "https://huggingface.co/datasets/abdessamad-bourkibate/Scam-Religious-Detection"
+      ],
+      [
+        "Tabayn classifier SMS",
+        "unknown (no licence file)",
+        "https://github.com/bayan6060/Tabayn-classifier-"
+      ],
+      [
+        "English-Arabic phishing email corpus (Salloum)",
+        "GPL-3.0 (GitHub) / CC BY-NC-SA 4.0 (Kaggle)",
+        "https://github.com/SaidSalloum/English-Arabic-Phishing-Email-Corpus"
+      ],
+      [
+        "Arabic phishing and legitimate emails (1,250 samples)",
+        "unknown (rianshalyozbaky) / MIT (bacartaleb listing)",
+        "https://www.kaggle.com/datasets/rianshalyozbaky/arabic-phishing-and-legitimate-emails-samples"
+      ],
+      [
+        "Intelligent phishing message Arabic (Alzahrani)",
+        "unknown (no licence file)",
+        "https://github.com/hudaalzahrani1/Intelligent-Phishing-Message-Arabic"
+      ],
+      [
+        "UCI SMS Spam Collection, Arabic machine translation (AdeenIlyas)",
+        "unknown (repo); UCI terms for the English original",
+        "https://github.com/AdeenIlyas/Arabic_Email_Spam_Classifier"
+      ],
+      [
+        "SMS Spam Multilingual Collection, Arabic column (M2M100)",
+        "GPL (HF card)",
+        "https://huggingface.co/datasets/dbarbedillo/SMS_Spam_Multilingual_Collection_Dataset"
+      ],
+      [
+        "OpenTextShield multilingual SMS, Arabic rows",
+        "MIT (repo)",
+        "https://github.com/TelecomsXChangeAPi/OpenTextShield"
+      ],
+      [
+        "ASLC-448 Arabic scam call transcripts",
+        "CC BY 4.0 (Mendeley)",
+        "https://data.mendeley.com/datasets/p384bgyzz3"
+      ],
+      [
+        "Egyptian PII call scripts (luna6 config)",
+        "Apache-2.0 (HF card warns the ChatGPT-written config may carry terms)",
+        "https://huggingface.co/datasets/masterofaudio2077/egyptian-pii-call-scripts"
+      ],
+      [
+        "all-scam-spam, Arabic-script rows (FredZhang7)",
+        "Apache-2.0 (HF card)",
+        "https://huggingface.co/datasets/FredZhang7/all-scam-spam"
+      ],
+      [
+        "Etiaq app Arabic spam additions",
+        "unknown (no licence file)",
+        "https://github.com/Yaracs01/Etiaq-app"
+      ],
+      [
+        "Haseen Arabic phishing dataset",
+        "MIT (repo)",
+        "https://github.com/joryomaira/phishing-dataset-arabic-GP"
+      ],
+      [
+        "APG Arabic Phishing Guard",
+        "NOASSERTION (GitHub cannot classify the licence file)",
+        "https://github.com/hashme-husban/APG-Arabic-Phishing-Guard"
+      ],
+      [
+        "Spam rules, ML, DL and LLM (Intisar3)",
+        "MIT (repo)",
+        "https://github.com/Intisar3/spam-rules-ml-dl-llm"
+      ],
+      [
+        "Kurdish scam detector, Arabic seed messages",
+        "MIT (repo)",
+        "https://github.com/mahmoudyouns22/kurdish-scam-detector"
+      ],
+      [
+        "Arabic dialectal phishing dataset (sultannizar)",
+        "Apache 2.0 (Kaggle listing)",
+        "https://www.kaggle.com/datasets/sultannizar/arabic-phishing-dataset"
+      ],
+      [
+        "Arabic phishing dataset 10k (zeyadkarim)",
+        "Apache 2.0 (Kaggle listing)",
+        "https://www.kaggle.com/datasets/zeyadkarim/arabic-phishing-dataset-10k-csv"
+      ],
+      [
+        "Social engineering detection benchmark with LLMs (Alqurashi)",
+        "MIT (Kaggle listing)",
+        "https://www.kaggle.com/datasets/dohaalqurashi/social-engineering-detection-benchmark-with-llms"
+      ],
+      [
+        "Qatar Scam Shield eval messages",
+        "unknown (no licence file)",
+        "https://github.com/rymameuri/Qatar-Scam-Shield-"
+      ],
+      [
+        "BeAwake eval messages",
+        "unknown (no licence file)",
+        "https://github.com/Skemo754/BeAwake"
+      ],
+      [
+        "Scam game cards (Kuwait and GCC)",
+        "MIT (repo)",
+        "https://github.com/SiteQ8/scam-game"
+      ],
+      [
+        "ScamBench training, Arabic culture subset",
+        "CC BY-SA 4.0 (HF card)",
+        "https://huggingface.co/datasets/shaw/scambench-training"
+      ],
+      [
+        "SANAD Saudi bank SMS parser fixtures",
+        "unknown (no licence file)",
+        "https://github.com/mmkhamis/SANAD"
+      ],
+      [
+        "Gulf Arabic tweets 2018 to 2020",
+        "CC BY 4.0 (HF card)",
+        "https://huggingface.co/datasets/AhmedSSabir/Gulf-Arabic-Tweets-2018-2020"
+      ],
+      [
+        "UCI SMS Spam Collection",
+        "CC BY 4.0 (UCI dataset page; the HF mirror ucirvine/sms_spam says unknown)",
+        "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip"
+      ],
+      [
+        "SMS Phishing Dataset (Mishra and Soni), Mendeley Data",
+        "CC BY 4.0",
+        "https://data.mendeley.com/datasets/f45bkkt8pr/1"
+      ],
+      [
+        "NUS SMS Corpus (Chen and Kan 2013)",
+        "unknown (repo gives no licence and asks for a citation)",
+        "https://github.com/kite1988/nus-sms-corpus"
+      ],
+      [
+        "British English SMS corpus (via SMISH_DT)",
+        "unknown",
+        "https://github.com/MarazMia/SMISH_DT"
+      ],
+      [
+        "ExAIS SMS Spam Dataset (Nigerian SMS)",
+        "unknown",
+        "https://github.com/AbayomiAlli/SMS-Spam-Dataset (cleaned CSV from MarazMia/SMISH_DT)"
+      ],
+      [
+        "SmishTank community smishing reports",
+        "unknown (smishtank.com terms)",
+        "https://smishtank.com/dataset (copy in MarazMia/SMISH_DT)"
+      ],
+      [
+        "SMS phishing messages from public SMS gateways (IEEE S&P 2024)",
+        "MIT",
+        "https://github.com/wspr-ncsu/sms-phishing"
+      ],
+      [
+        "SpamHunter spam SMS reported on Twitter, 2018 to 2022",
+        "unknown",
+        "https://github.com/opmusic/SpamHunter_dataset"
+      ],
+      [
+        "Super SMS dataset (Salman et al.)",
+        "unknown",
+        "https://github.com/smspamresearch/spstudy"
+      ],
+      [
+        "Revised Indian SMS dataset",
+        "unknown",
+        "https://github.com/shshnk158/Multilingual-SMS-spam-detection-using-RNN (via SMISH_DT)"
+      ],
+      [
+        "DIFrauD, SMS subset",
+        "MIT",
+        "https://huggingface.co/datasets/redasers/difraud"
+      ],
+      [
+        "ScamShield dataset (sidzzz07)",
+        "MIT",
+        "https://huggingface.co/datasets/sidzzz07/scamshield-dataset"
+      ],
+      [
+        "scam-ham-india",
+        "apache-2.0",
+        "https://huggingface.co/datasets/anmolshrivastav/scam-ham-india"
+      ],
+      [
+        "Discord phishing and scam messages (clean)",
+        "MIT",
+        "https://huggingface.co/datasets/wangyuancheng/discord-phishing-scam-clean"
+      ],
+      [
+        "Deysi spam-detection-dataset",
+        "apache-2.0",
+        "https://huggingface.co/datasets/Deysi/spam-detection-dataset"
+      ],
+      [
+        "Hinglish scam text dataset",
+        "cc-by-4.0",
+        "https://huggingface.co/datasets/bolewara/hinglish-scam-text-dataset"
+      ],
+      [
+        "SMS spam categories (vsak)",
+        "unknown",
+        "https://huggingface.co/datasets/vsak/sms_spam_category"
+      ],
+      [
+        "Adaption SMS fraud classification",
+        "unknown (none in card)",
+        "https://huggingface.co/datasets/haxrits/adaption-sms-fraud-classification"
+      ],
+      [
+        "Balanced SMS smishing dataset (LLM paraphrases of Mishra and Soni), Mendeley Data",
+        "CC BY 4.0",
+        "https://data.mendeley.com/datasets/vmg875v4xs/1"
+      ],
+      [
+        "India spam SMS (CloveAI)",
+        "MIT",
+        "https://huggingface.co/datasets/CloveAI/india-spam-sms"
+      ],
+      [
+        "Scam classification multiclass (Shade63)",
+        "unknown (no licence in card)",
+        "https://huggingface.co/datasets/Shade63/scam-classification-multiclass"
+      ],
+      [
+        "Africa smishing SMS phishing (electricsheepafrica)",
+        "other",
+        "https://huggingface.co/datasets/electricsheepafrica/africa-smishing-sms-phishing"
+      ],
+      [
+        "Indian scam SMS, synthetic and label-audited",
+        "cc-by-4.0",
+        "https://huggingface.co/datasets/Ridham115/indian-scam-sms-synthetic-audited"
+      ],
+      [
+        "SMS OTP spam dataset",
+        "MIT",
+        "https://huggingface.co/datasets/alusci/sms-otp-spam-dataset"
+      ],
+      [
+        "Smishing synthetic (itsG)",
+        "unknown",
+        "https://huggingface.co/datasets/itsG/smishing-synthetic"
+      ],
+      [
+        "ScamGuardBench v0.2 (standard and hard)",
+        "apache-2.0",
+        "https://huggingface.co/datasets/flowxai/scamguardbench"
+      ],
+      [
+        "Jawbreaker scam-defense data (v8)",
+        "MIT",
+        "https://huggingface.co/datasets/build-small-hackathon/jawbreaker-scam-defense-data"
+      ],
+      [
+        "Fraud messages (emunah)",
+        "lgpl-3.0",
+        "https://huggingface.co/datasets/emunah/fraud_messages"
+      ],
+      [
+        "ScamShield contrastive job-offer letters (rehan-ml)",
+        "MIT",
+        "https://huggingface.co/datasets/rehan-ml/scamshield-scam-detection-data"
+      ],
+      [
+        "Aura phishing email corpus",
+        "cc-by-4.0 (HF card; the component corpora have their own terms)",
+        "https://huggingface.co/datasets/kudzaiprichard/aura-phishing-email-corpus"
+      ],
+      [
+        "Seven phishing email datasets (Enron, Ling, TREC-05, TREC-06 families)",
+        "other",
+        "https://huggingface.co/datasets/puyang2025/seven-phishing-email-datasets"
+      ],
+      [
+        "Phishing email dataset (zefang-liu; Kaggle subhajournal)",
+        "lgpl-3.0",
+        "https://huggingface.co/datasets/zefang-liu/phishing-email-dataset"
+      ],
+      [
+        "PhishingEmailDetection v2.0 (cybersectony), email rows",
+        "unknown (none in card)",
+        "https://huggingface.co/datasets/cybersectony/PhishingEmailDetectionv2.0"
+      ],
+      [
+        "CLAIR fraudulent email corpus (tasksource)",
+        "cc-by-3.0",
+        "https://huggingface.co/datasets/tasksource/CLAIR_email_fraud"
+      ],
+      [
+        "DIFrauD, phishing subset",
+        "MIT",
+        "https://huggingface.co/datasets/redasers/difraud"
+      ],
+      [
+        "all-scam-spam junkmail dataset (FredZhang7)",
+        "apache-2.0",
+        "https://huggingface.co/datasets/FredZhang7/all-scam-spam"
+      ],
+      [
+        "Telegram spam ham (thehamkercat)",
+        "wtfpl",
+        "https://huggingface.co/datasets/thehamkercat/telegram-spam-ham"
+      ],
+      [
+        "LLMGen phishing email dataset (GPT part)",
+        "apache-2.0",
+        "https://huggingface.co/datasets/Dizzzy0x00/LLMGen-Phishing-Email-Dataset"
+      ],
+      [
+        "Phishing and benign email dataset (darkknight25)",
+        "MIT",
+        "https://huggingface.co/datasets/darkknight25/phishing_benign_email_dataset"
+      ],
+      [
+        "DIFrauD, job scams subset (EMSCAD)",
+        "MIT",
+        "https://huggingface.co/datasets/redasers/difraud"
+      ]
+    ]
+  },
+  "rows": {
+    "train": 314336,
+    "val": 37382,
+    "test": 39956,
+    "demo_checks": 12
+  },
+  "python_version": "3.12.15",
+  "metrics_file": "message_tfidf_lr.metrics.json",
+  "card_file": "services/engine/burhan_engine/models/cards/message_tfidf_lr.md"
+}

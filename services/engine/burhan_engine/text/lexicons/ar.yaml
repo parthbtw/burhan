@@ -1,0 +1,44 @@
+# Arabic red-flag phrases. Ported from apps/web/lib/demo/lexicons.ts.
+# Written naturally; the loader folds them the same way as the message text (unified alef forms,
+# no marks). {AMOUNT} is a number pattern and {ARABIC_WORD} the rest of an Arabic word.
+rules:
+  - category: urgency
+    severity: medium
+    reason_code: urgency_deadline
+    pattern: 'خلال\s+\d+\s+(?:ساعة|ساعات|دقيقة|دقائق|يوم|أيام)'
+  - category: urgency
+    severity: medium
+    reason_code: urgency_now
+    pattern: 'فورا|عاجل|حالا|آخر\s+فرصة|في\s+أسرع\s+وقت|إشعار\s+أخير|اليوم\s+فقط'
+  - category: threat_penalty
+    severity: medium
+    reason_code: threat_cancellation
+    pattern: 'سيتم\s+(?:إلغا|إيقاف|تعليق|حظر|إغلاق|تجميد){ARABIC_WORD}'
+  - category: threat_penalty
+    severity: medium
+    reason_code: threat_legal
+    pattern: 'إجراء\s+قانوني|إجراءات\s+قانونية|منع\s+السفر|غرامة\s+إضافية|غرامات\s+إضافية'
+  - category: reward_lure
+    severity: medium
+    reason_code: reward_refund
+    pattern: 'استرداد(?:\s+رسوم)?(?:\s+معلق)?(?:\s+بقيمة\s+{AMOUNT}\s*(?:درهما|درهم))?'
+  - category: reward_lure
+    severity: medium
+    reason_code: reward_prize
+    pattern: 'ربحت|جائزة\s+نقدية|مبروك\s+لقد|تعويض\s+مالي|مبلغ\s+غير\s+مستلم'
+  - category: payment_request
+    severity: high
+    reason_code: payment_now
+    pattern: 'ادفع\s+الآن|سدد\s+الآن|ادفع\s+فورا'
+  - category: payment_request
+    severity: high
+    reason_code: payment_card
+    pattern: 'رقم\s+البطاقة|بيانات\s+البطاقة|بيانات\s+بطاقتك|بيانات\s+الدفع|تفاصيل\s+الدفع'
+  - category: credential_request
+    severity: high
+    reason_code: credential_code
+    pattern: 'رمز\s+التحقق|الرمز\s+السري|الرقم\s+السري|رمز\s+الأمان'
+  - category: credential_request
+    severity: high
+    reason_code: credential_login
+    pattern: 'كلمة\s+المرور|رقم\s+الهوية|تأكيد\s+هويتك|تأكيد\s+حسابك'

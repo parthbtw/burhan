@@ -1,0 +1,16 @@
+{
+  "key": "011f42f52e1ac4860cf37785cd78636240d06e9addc1628cb8e56d26635e2b40",
+  "prompt_version": "warning-2026-11-10-v1",
+  "model": "gpt-6-luna",
+  "created_at": "2026-11-09T23:26:46.773Z",
+  "output": {
+    "title": {
+      "en": "Fake Parking Fine Messages",
+      "ar": "رسائل مزيفة بشأن مخالفات المواقف"
+    },
+    "body": {
+      "en": "Messages claiming you have a parking fine are fake and do not come from Fujairah Government Portal. Do not open any link or enter card details or codes. Check messages in Burhan and use the official channel at https://fujairah.ae.",
+      "ar": "الرسائل التي تزعم وجود مخالفة مواقف مزيفة ولا تصدر عن بوابة حكومة الفجيرة. لا تفتح أي رابط ولا تُدخل بيانات البطاقة أو الرموز. تحقّق من الرسائل عبر برهان واستخدم القناة الرسمية على https://fujairah.ae."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "key": "097cd2edabc5a7dc0fc046a9d4a024d06746bbd24c41e760cc36f65d41bd6e4c",
+  "prompt_version": "ask-2026-11-10-v2",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-11-10T14:16:54.514Z",
+  "output": {
+    "text": "1. Don’t enter any details, and close the page.\n2. If you entered a password, change it now.\n3. If you entered UAE Pass details, contact UAE Pass support through its official channels.\n4. Did you enter any details or pay? Tell me only what type, not the actual details.\n5. You can report it with the Report button."
+  }
+}

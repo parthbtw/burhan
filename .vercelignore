@@ -1,0 +1,25 @@
+# Only the web app and the demo data it reads are uploaded to Vercel.
+# Secrets never leave this machine through an upload; Vercel gets them as project settings.
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+node_modules
+**/node_modules
+.next
+**/.next
+/.git
+/.vercel
+/services
+/design
+/docs
+/supabase
+/data/raw
+/data/interim
+/data/processed
+/data/synthetic
+/data/cards
+*.log
+.DS_Store
+/.github

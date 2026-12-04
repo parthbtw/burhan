@@ -1,0 +1,68 @@
+{
+  "language": "en",
+  "score": 0.93,
+  "model_version": "mock-msg-0",
+  "red_flags": [
+    {
+      "category": "reward_lure",
+      "matched_text": "fee refund of AED 350",
+      "start": 42,
+      "end": 63,
+      "severity": "medium",
+      "reason_code": "reward_refund"
+    },
+    {
+      "category": "urgency",
+      "matched_text": "within 24 hours",
+      "start": 74,
+      "end": 89,
+      "severity": "medium",
+      "reason_code": "urgency_deadline"
+    },
+    {
+      "category": "threat_penalty",
+      "matched_text": "it will be cancelled",
+      "start": 93,
+      "end": 113,
+      "severity": "medium",
+      "reason_code": "threat_cancellation"
+    },
+    {
+      "category": "lookalike_domain",
+      "matched_text": "fujairah-refund.com",
+      "start": 123,
+      "end": 142,
+      "severity": "critical",
+      "reason_code": "lookalike_combosquat"
+    },
+    {
+      "category": "seal_missing",
+      "matched_text": "Fujairah Finance Dept",
+      "start": 0,
+      "end": 21,
+      "severity": "medium",
+      "reason_code": "seal_missing_adopted_entity"
+    }
+  ],
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "fujairah-refund.com",
+      "display_value": "fujairah-refund.com"
+    },
+    {
+      "type": "url",
+      "value": "https://fujairah-refund.com/claim",
+      "display_value": "https://fujairah-refund.com/claim"
+    }
+  ],
+  "nearest_official": {
+    "official_domain": "fujairah.ae",
+    "entity_slug": "fujairah-finance",
+    "distance": 10,
+    "skeleton_distance": 10,
+    "similarity": 0.62,
+    "technique": "combosquat"
+  },
+  "seal_code": null
+}

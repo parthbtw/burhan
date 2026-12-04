@@ -1,0 +1,33 @@
+{
+  "key": "374e25f3848e63d352e80baa5e1b18e1bc2178f875b71bf8b093e131594460f7",
+  "prompt_version": "explain-2026-11-10-v1",
+  "model": "gpt-6-luna",
+  "created_at": "2026-11-10T13:51:49.689Z",
+  "output": [
+    {
+      "code": "confirmed_indicator",
+      "en": "A government analyst confirmed that fujairah-refund.com is fake (case BRH-2026-0107).",
+      "ar": "أكد محلل حكومي أن fujairah-refund.com موقع مزيف (القضية BRH-2026-0107)."
+    },
+    {
+      "code": "lookalike_domain",
+      "en": "The address looks like the official address, fujairah.ae.",
+      "ar": "يشبه العنوان العنوان الرسمي fujairah.ae."
+    },
+    {
+      "code": "seal_missing",
+      "en": "Government messages carry a Burhan Seal, but this one does not.",
+      "ar": "تحمل الرسائل الحكومية ختم برهان، لكن هذه الرسالة لا تحمله."
+    },
+    {
+      "code": "reward_lure",
+      "en": "It promises an unexpected refund.",
+      "ar": "تعدك باسترداد مالي غير متوقع."
+    },
+    {
+      "code": "urgency",
+      "en": "It pressures you to act within 24 hours.",
+      "ar": "تضغط عليك للتصرف خلال 24 ساعة."
+    }
+  ]
+}

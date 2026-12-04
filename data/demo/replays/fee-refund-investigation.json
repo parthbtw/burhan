@@ -1,0 +1,516 @@
+{
+  "id": "fee-refund-investigation",
+  "description": "Recorded investigation of the demo look-alike site for the hero scenario. Every lookup result is simulated demo data: no real network call was made and no real site exists.",
+  "simulated": true,
+  "targets": [
+    "fujairah-refund.com"
+  ],
+  "total_ms": 29700,
+  "events": [
+    {
+      "at_ms": 400,
+      "event": {
+        "event": "step_started",
+        "step_no": 1,
+        "tool": "rdap_lookup",
+        "narration_en": "Checking who registered fujairah-refund.com",
+        "narration_ar": "التحقق من الجهة التي سجلت fujairah-refund.com"
+      }
+    },
+    {
+      "at_ms": 2800,
+      "event": {
+        "event": "step_completed",
+        "step_no": 1,
+        "summary_en": "Registered 2 days ago with Domain Registrar (simulated).",
+        "data_ref": "step:1",
+        "duration_ms": 2400
+      }
+    },
+    {
+      "at_ms": 2900,
+      "event": {
+        "event": "graph_update",
+        "nodes": [
+          {
+            "id": "domain:fujairah-refund.com",
+            "type": "domain",
+            "label": "fujairah-refund.com",
+            "status": null,
+            "report_count": 0,
+            "first_seen_at": null
+          },
+          {
+            "id": "registrar:domain-registrar-simulated",
+            "type": "registrar",
+            "label": "Domain Registrar (simulated)",
+            "status": null,
+            "report_count": 0,
+            "first_seen_at": null
+          }
+        ],
+        "edges": [
+          {
+            "id": "domain:fujairah-refund.com|registered_with|registrar:domain-registrar-simulated",
+            "source": "domain:fujairah-refund.com",
+            "target": "registrar:domain-registrar-simulated",
+            "relation": "registered_with"
+          }
+        ]
+      }
+    },
+    {
+      "at_ms": 3200,
+      "event": {
+        "event": "step_started",
+        "step_no": 2,
+        "tool": "dns_lookup",
+        "narration_en": "Finding where the site is hosted",
+        "narration_ar": "البحث عن مكان استضافة الموقع"
+      }
+    },
+    {
+      "at_ms": 5100,
+      "event": {
+        "event": "step_completed",
+        "step_no": 2,
+        "summary_en": "The site points to the server 203.0.113.24.",
+        "data_ref": "step:2",
+        "duration_ms": 1900
+      }
+    },
+    {
+      "at_ms": 5200,
+      "event": {
+        "event": "graph_update",
+        "nodes": [
+          {
+            "id": "ip:203.0.113.24",
+            "type": "ip",
+            "label": "203.0.113.24",
+            "status": null,
+            "report_count": 0,
+            "first_seen_at": null
+          }
+        ],
+        "edges": [
+          {
+            "id": "domain:fujairah-refund.com|hosted_on|ip:203.0.113.24",
+            "source": "domain:fujairah-refund.com",
+            "target": "ip:203.0.113.24",
+            "relation": "hosted_on"
+          }
+        ]
+      }
+    },
+    {
+      "at_ms": 5500,
+      "event": {
+        "event": "step_started",
+        "step_no": 3,
+        "tool": "ip_owner",
+        "narration_en": "Checking who runs the server",
+        "narration_ar": "التحقق من الجهة التي تدير الخادم"
+      }
+    },
+    {
+      "at_ms": 7600,
+      "event": {
+        "event": "step_completed",
+        "step_no": 3,
+        "summary_en": "The server belongs to Hosting Provider (simulated).",
+        "data_ref": "step:3",
+        "duration_ms": 2100
+      }
+    },
+    {
+      "at_ms": 7700,
+      "event": {
+        "event": "graph_update",
+        "nodes": [
+          {
+            "id": "hosting_provider:hosting-provider-simulated",
+            "type": "hosting_provider",
+            "label": "Hosting Provider (simulated)",
+            "status": null,
+            "report_count": 0,
+            "first_seen_at": null
+          }
+        ],
+        "edges": [
+          {
+            "id": "ip:203.0.113.24|hosted_on|hosting_provider:hosting-provider-simulated",
+            "source": "ip:203.0.113.24",
+            "target": "hosting_provider:hosting-provider-simulated",
+            "relation": "hosted_on"
+          }
+        ]
+      }
+    },
+    {
+      "at_ms": 8000,
+      "event": {
+        "event": "step_started",
+        "step_no": 4,
+        "tool": "cert_search",
+        "narration_en": "Looking for security certificates with similar names",
+        "narration_ar": "البحث عن شهادات أمان بأسماء مشابهة"
+      }
+    },
+    {
+      "at_ms": 11600,
+      "event": {
+        "event": "step_completed",
+        "step_no": 4,
+        "summary_en": "Found 3 certificates for names that imitate fujairah.ae.",
+        "data_ref": "step:4",
+        "duration_ms": 3600
+      }
+    },
+    {
+      "at_ms": 11700,
+      "event": {
+        "event": "finding",
+        "text_en": "3 security certificates were issued for names that imitate fujairah.ae.",
+        "text_ar": "صدرت 3 شهادات أمان لأسماء تقلد fujairah.ae.",
+        "severity": "medium"
+      }
+    },
+    {
+      "at_ms": 12000,
+      "event": {
+        "event": "step_started",
+        "step_no": 5,
+        "tool": "safe_fetch",
+        "narration_en": "Reading the page safely",
+        "narration_ar": "قراءة الصفحة بأمان"
+      }
+    },
+    {
+      "at_ms": 14900,
+      "event": {
+        "event": "step_completed",
+        "step_no": 5,
+        "summary_en": "The page is live. Its title is \"Fee Refund Portal\".",
+        "data_ref": "step:5",
+        "duration_ms": 2900
+      }
+    },
+    {
+      "at_ms": 15200,
+      "event": {
+        "event": "step_started",
+        "step_no": 6,
+        "tool": "screenshot",
+        "narration_en": "Taking a screenshot for evidence",
+        "narration_ar": "التقاط صورة للصفحة كدليل"
+      }
+    },
+    {
+      "at_ms": 18500,
+      "event": {
+        "event": "step_completed",
+        "step_no": 6,
+        "summary_en": "Screenshot saved for the Evidence Pack (watermarked SIMULATED SCAM EXAMPLE).",
+        "data_ref": "step:6",
+        "duration_ms": 3300
+      }
+    },
+    {
+      "at_ms": 18800,
+      "event": {
+        "event": "step_started",
+        "step_no": 7,
+        "tool": "extract_entities",
+        "narration_en": "Looking for payment and login forms",
+        "narration_ar": "البحث عن نماذج الدفع وتسجيل الدخول"
+      }
+    },
+    {
+      "at_ms": 21300,
+      "event": {
+        "event": "step_completed",
+        "step_no": 7,
+        "summary_en": "The form asks for card number, CVV, and a one-time code. An IBAN was found.",
+        "data_ref": "step:7",
+        "duration_ms": 2500
+      }
+    },
+    {
+      "at_ms": 21400,
+      "event": {
+        "event": "finding",
+        "text_en": "The page asks for card number, CVV, and a one-time code.",
+        "text_ar": "الصفحة تطلب رقم البطاقة ورمز الأمان ورمز التحقق.",
+        "severity": "critical"
+      }
+    },
+    {
+      "at_ms": 21500,
+      "event": {
+        "event": "graph_update",
+        "nodes": [
+          {
+            "id": "iban:AE000000000000000000001",
+            "type": "iban",
+            "label": "AE00 0000 0000 0000 0000 001",
+            "status": null,
+            "report_count": 0,
+            "first_seen_at": null
+          }
+        ],
+        "edges": [
+          {
+            "id": "domain:fujairah-refund.com|payment_goes_to|iban:AE000000000000000000001",
+            "source": "domain:fujairah-refund.com",
+            "target": "iban:AE000000000000000000001",
+            "relation": "payment_goes_to"
+          }
+        ]
+      }
+    },
+    {
+      "at_ms": 21800,
+      "event": {
+        "event": "step_started",
+        "step_no": 8,
+        "tool": "registry_compare",
+        "narration_en": "Comparing with the Official Registry",
+        "narration_ar": "المقارنة مع السجل الرسمي"
+      }
+    },
+    {
+      "at_ms": 24000,
+      "event": {
+        "event": "step_completed",
+        "step_no": 8,
+        "summary_en": "The site imitates the official fujairah.ae by adding the word \"refund\" (combosquat).",
+        "data_ref": "step:8",
+        "duration_ms": 2200
+      }
+    },
+    {
+      "at_ms": 24100,
+      "event": {
+        "event": "finding",
+        "text_en": "The address imitates the official fujairah.ae.",
+        "text_ar": "العنوان يقلد العنوان الرسمي fujairah.ae.",
+        "severity": "high"
+      }
+    },
+    {
+      "at_ms": 24400,
+      "event": {
+        "event": "step_started",
+        "step_no": 9,
+        "tool": "find_related",
+        "narration_en": "Looking for sister sites",
+        "narration_ar": "البحث عن مواقع شقيقة"
+      }
+    },
+    {
+      "at_ms": 27800,
+      "event": {
+        "event": "step_completed",
+        "step_no": 9,
+        "summary_en": "Found 2 sister sites on the same server: fujairah-fees.net and fujairahpay.com.",
+        "data_ref": "step:9",
+        "duration_ms": 3400
+      }
+    },
+    {
+      "at_ms": 27900,
+      "event": {
+        "event": "finding",
+        "text_en": "Two sister sites share the same server: fujairah-fees.net and fujairahpay.com.",
+        "text_ar": "موقعان شقيقان يشتركان في الخادم نفسه: fujairah-fees.net و fujairahpay.com.",
+        "severity": "high"
+      }
+    },
+    {
+      "at_ms": 28000,
+      "event": {
+        "event": "graph_update",
+        "nodes": [
+          {
+            "id": "domain:fujairah-fees.net",
+            "type": "domain",
+            "label": "fujairah-fees.net",
+            "status": null,
+            "report_count": 0,
+            "first_seen_at": null
+          },
+          {
+            "id": "domain:fujairahpay.com",
+            "type": "domain",
+            "label": "fujairahpay.com",
+            "status": null,
+            "report_count": 0,
+            "first_seen_at": null
+          }
+        ],
+        "edges": [
+          {
+            "id": "domain:fujairah-fees.net|hosted_on|ip:203.0.113.24",
+            "source": "domain:fujairah-fees.net",
+            "target": "ip:203.0.113.24",
+            "relation": "hosted_on"
+          },
+          {
+            "id": "domain:fujairahpay.com|hosted_on|ip:203.0.113.24",
+            "source": "domain:fujairahpay.com",
+            "target": "ip:203.0.113.24",
+            "relation": "hosted_on"
+          },
+          {
+            "id": "domain:fujairah-fees.net|registered_with|registrar:domain-registrar-simulated",
+            "source": "domain:fujairah-fees.net",
+            "target": "registrar:domain-registrar-simulated",
+            "relation": "registered_with"
+          },
+          {
+            "id": "domain:fujairahpay.com|registered_with|registrar:domain-registrar-simulated",
+            "source": "domain:fujairahpay.com",
+            "target": "registrar:domain-registrar-simulated",
+            "relation": "registered_with"
+          }
+        ]
+      }
+    },
+    {
+      "at_ms": 28300,
+      "event": {
+        "event": "step_started",
+        "step_no": 10,
+        "tool": "submit_report",
+        "narration_en": "Writing the report",
+        "narration_ar": "كتابة التقرير"
+      }
+    },
+    {
+      "at_ms": 29200,
+      "event": {
+        "event": "step_completed",
+        "step_no": 10,
+        "summary_en": "Report ready for the analyst to review.",
+        "data_ref": "step:10",
+        "duration_ms": 900
+      }
+    },
+    {
+      "at_ms": 29400,
+      "event": {
+        "event": "report",
+        "report": {
+          "verdict_suggestion": "likely_impersonation",
+          "confidence": 0.92,
+          "summary_en": "fujairah-refund.com imitates the Fujairah Finance Department, asks for card details, and shares a server with two sister sites.",
+          "summary_ar": "الموقع fujairah-refund.com ينتحل صفة دائرة المالية بحكومة الفجيرة ويطلب بيانات البطاقة ويشترك في خادم واحد مع موقعين شقيقين.",
+          "key_findings": [
+            {
+              "text_en": "Registered 2 days ago with Domain Registrar (simulated).",
+              "text_ar": "تم تسجيله قبل يومين لدى مسجل النطاقات (محاكاة).",
+              "evidence_refs": [
+                "step:1"
+              ]
+            },
+            {
+              "text_en": "Hosted on the server 203.0.113.24 at Hosting Provider (simulated).",
+              "text_ar": "مستضاف على الخادم 203.0.113.24 لدى مزود الاستضافة (محاكاة).",
+              "evidence_refs": [
+                "step:2",
+                "step:3"
+              ]
+            },
+            {
+              "text_en": "The page asks for card number, CVV, and a one-time code.",
+              "text_ar": "الصفحة تطلب رقم البطاقة ورمز الأمان ورمز التحقق.",
+              "evidence_refs": [
+                "step:5",
+                "step:6",
+                "step:7"
+              ]
+            },
+            {
+              "text_en": "The address imitates the official fujairah.ae by adding the word \"refund\".",
+              "text_ar": "العنوان يقلد العنوان الرسمي fujairah.ae بإضافة كلمة refund.",
+              "evidence_refs": [
+                "step:8"
+              ]
+            },
+            {
+              "text_en": "Two sister sites share the same server: fujairah-fees.net and fujairahpay.com.",
+              "text_ar": "موقعان شقيقان يشتركان في الخادم نفسه: fujairah-fees.net و fujairahpay.com.",
+              "evidence_refs": [
+                "step:4",
+                "step:9"
+              ]
+            }
+          ],
+          "indicators": [
+            {
+              "type": "registrar",
+              "value": "domain-registrar-simulated",
+              "relation": "registered_with"
+            },
+            {
+              "type": "ip",
+              "value": "203.0.113.24",
+              "relation": "hosted_on"
+            },
+            {
+              "type": "hosting_provider",
+              "value": "hosting-provider-simulated",
+              "relation": "hosted_on"
+            },
+            {
+              "type": "iban",
+              "value": "AE000000000000000000001",
+              "relation": "payment_goes_to"
+            },
+            {
+              "type": "domain",
+              "value": "fujairah-fees.net",
+              "relation": "same_ip"
+            },
+            {
+              "type": "domain",
+              "value": "fujairahpay.com",
+              "relation": "same_ip"
+            }
+          ],
+          "recommended_actions": [
+            {
+              "action": "remove_site",
+              "partner_type": "hosting",
+              "priority": "high"
+            },
+            {
+              "action": "suspend_domain",
+              "partner_type": "registrar",
+              "priority": "high"
+            },
+            {
+              "action": "block_sender",
+              "partner_type": "telecom",
+              "priority": "high"
+            },
+            {
+              "action": "freeze_account",
+              "partner_type": "bank",
+              "priority": "medium"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "at_ms": 29700,
+      "event": {
+        "event": "done",
+        "investigation_id": "replay",
+        "mode": "replay"
+      }
+    }
+  ]
+}

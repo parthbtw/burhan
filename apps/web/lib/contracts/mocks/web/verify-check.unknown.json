@@ -1,0 +1,32 @@
+{
+  "check_id": "chk_mock_unknown",
+  "input_type": "sms",
+  "text": "__ECHO__",
+  "verdict": "not_verified",
+  "risk_score": 0.12,
+  "confidence": "medium",
+  "title": {
+    "en": "Not verified",
+    "ar": "غير موثّق"
+  },
+  "summary": {
+    "en": "Burhan found no warning signs, but this is not a verified official message. Mock response: the real engine is not connected yet.",
+    "ar": "لم يجد برهان علامات تحذير، لكن هذه ليست رسالة رسمية موثقة. رد تجريبي: المحرك الحقيقي غير متصل بعد."
+  },
+  "reasons": [
+    {
+      "code": "not_in_registry",
+      "en": "Nothing in this message matches an official channel in the Registry.",
+      "ar": "لا شيء في هذه الرسالة يطابق قناة رسمية في السجل."
+    }
+  ],
+  "highlights": [],
+  "official_alternative": null,
+  "seal": null,
+  "case_ref": null,
+  "indicators": [],
+  "model_versions": {
+    "url": "mock-url-0",
+    "message": "mock-msg-0"
+  }
+}

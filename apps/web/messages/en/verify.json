@@ -1,0 +1,463 @@
+{
+  "verify": {
+    "meta": {
+      "title": "Burhan Verify",
+      "shortTitle": "Burhan",
+      "description": "Check a message, link, or number that claims to be from the government."
+    },
+    "nav": {
+      "label": "Main",
+      "skip": "Skip to the content",
+      "home": "Home",
+      "check": "Check",
+      "ask": "Ask",
+      "directory": "Directory"
+    },
+    "titles": {
+      "check": "Check",
+      "result": "Result",
+      "seal": "Check a Burhan code",
+      "sealResult": "Burhan code result",
+      "report": "Report this message",
+      "reportSent": "Your report",
+      "recover": "Get help now",
+      "directory": "Official Directory",
+      "ask": "Ask Burhan"
+    },
+    "back": {
+      "toCheck": "Back to the check screen",
+      "toCheckShort": "Back to check",
+      "toHome": "Back to home",
+      "toResult": "Back to the result",
+      "toDirectory": "Back to the Official Directory",
+      "toSeal": "Check another code",
+      "toSealForm": "Back to the code screen"
+    },
+    "types": {
+      "link": "Link",
+      "sms": "SMS",
+      "email": "Email",
+      "phone": "Phone",
+      "sender_id": "Sender ID",
+      "social": "Social",
+      "app": "App"
+    },
+    "proofFrom": {
+      "generic": "As pasted",
+      "link": "Link, as pasted",
+      "sms": "SMS, as pasted",
+      "email": "Email, as pasted",
+      "phone": "Phone number, as typed",
+      "sender_id": "Sender ID, as typed",
+      "social": "Social account, as pasted",
+      "app": "App, as pasted"
+    },
+    "privacyLine": "Burhan does not keep what you check unless you report it.",
+    "home": {
+      "title": "Check a message or link",
+      "lead": "Paste it below. Burhan tells you if it is genuine, and shows you why.",
+      "placeholder": "Paste a message, link, or number",
+      "check": "Check",
+      "chipsLabel": "Or start with what you have",
+      "moreLabel": "More ways to check",
+      "warningLabel": "Public warning",
+      "read": "Read",
+      "readWarning": "Read the warning: {title}",
+      "published": "Published {date} at {time}",
+      "actions": {
+        "seal": "Check a Burhan code",
+        "sealSub": "Type the code from the message",
+        "ask": "Ask Burhan",
+        "askSub": "Ask about a message or what to do next",
+        "directory": "Official Directory",
+        "directorySub": "Find the real websites and sender names"
+      },
+      "answersTitle": "The four answers Burhan gives",
+      "answers": {
+        "verified_official": "It matches an official channel or carries a valid Burhan code.",
+        "suspicious": "It has warning signs. A person has not confirmed it yet.",
+        "confirmed_fake": "A government analyst has confirmed it is a scam.",
+        "not_verified": "No warning signs, but nothing proves it is official."
+      }
+    },
+    "check": {
+      "title": "What do you want to check?",
+      "senderLabel": "Who does it say it is from? (optional)",
+      "submit": "Check",
+      "examplesLabel": "Try an example",
+      "examplesNote": "Examples are simulated messages for the demo.",
+      "emptyError": "Paste or type something to check first.",
+      "stillHere": "Your message is still here",
+      "checkingTitle": "Checking your message",
+      "checkingLead": "This is usually quick. Stay on this screen.",
+      "stepsLabel": "What Burhan is doing",
+      "noTimer": "Steps tick as the work finishes. Nothing here is a timer.",
+      "cancel": "Cancel",
+      "field": {
+        "generic": { "label": "Message, link, or number", "placeholder": "Paste a message, link, or number" },
+        "link": { "label": "Link", "placeholder": "Paste the link here" },
+        "sms": { "label": "Message", "placeholder": "Paste the message here" },
+        "email": { "label": "Email", "placeholder": "Paste the email text here" },
+        "phone": { "label": "Phone number", "placeholder": "Type the number that called or messaged you" },
+        "sender_id": { "label": "Sender ID", "placeholder": "Type the sender name shown on the message" },
+        "social": { "label": "Social account", "placeholder": "Paste the account name or its link" },
+        "app": { "label": "App", "placeholder": "Paste the app name or its store link" }
+      },
+      "examples": {
+        "refund": {
+          "label": "Fee refund SMS",
+          "text": "Fujairah Finance Dept: You have a pending fee refund of AED 350. Claim it within 24 hours or it will be cancelled: https://fujairah-refund.com/claim",
+          "sender": "Fujairah Finance Dept"
+        },
+        "sealed": {
+          "label": "Sealed government SMS",
+          "text": "Fujairah Finance Department: Your trade licence fee of AED 1,200 is due on 30 Nov 2026. Pay only through fujairah.ae. Burhan code: 7K4Q-2M9X",
+          "sender": "FujFinance"
+        },
+        "parcel": {
+          "label": "Parcel message",
+          "text": "Your parcel could not be delivered. Pay the AED 9 redelivery fee within 2 hours and send your card number and the code we text you."
+        }
+      },
+      "steps": {
+        "read": "Reading the message",
+        "registry": "Looking up the Registry",
+        "address": "Checking the address",
+        "reports": "Checking known scam reports",
+        "reasons": "Writing the reasons"
+      },
+      "stepStatus": {
+        "pending": "Waiting",
+        "active": "Running",
+        "done": "Done"
+      },
+      "error": {
+        "genericTitle": "We could not check this right now.",
+        "genericBody": "Nothing was saved. Try again in a moment.",
+        "rateTitle": "Too many checks in a short time.",
+        "rateBody": "Wait a minute, then try again. Nothing was saved.",
+        "validationTitle": "Burhan could not read this.",
+        "validationBody": "Paste a message, link, or number of up to 5,000 characters."
+      }
+    },
+    "result": {
+      "missingTitle": "This result is no longer here",
+      "missingBody": "Burhan does not keep what you check. A result stays on this device only until you close the tab. Check the message again to see it.",
+      "checkMessage": "Check a message",
+      "confirmedToday": "Confirmed by a government analyst today at {time}.",
+      "confirmedOn": "Confirmed by a government analyst on {date} at {time}.",
+      "caseRef": "Case <ev>{ref}</ev>.",
+      "proofLabel": "Your message",
+      "proofLabelMarked": "Your message, with the warning signs marked",
+      "verifiedHint": "No warning signs found. Every link and sender matches an official channel.",
+      "verifiedSealHint": "No warning signs found. Every word matches what the department sent.",
+      "signsFound": "{count, plural, =0 {No warning signs found} one {{n} warning sign found} other {{n} warning signs found}}",
+      "tapOne": "Tap one to see why",
+      "selectOne": "Select one to see why",
+      "noSigns": "No warning signs found",
+      "noSignsBody": "That is not the same as genuine. Burhan found no Burhan code, and no link or sender name that it can match to an official channel.",
+      "officialChannel": "Official channel",
+      "goReal": "Go to the real one",
+      "sureTitle": "How to be sure",
+      "sureBody": "Use contact details you find yourself, not the ones in a message.",
+      "sureDirectory": "Search the Official Directory",
+      "sureDirectorySub": "Real websites and sender names",
+      "sureSeal": "Check a Burhan code",
+      "sureSealSub": "If a message carries one, type it in",
+      "reportedCount": "{count, plural, one {{n} person has already reported this message.} other {{n} people have already reported this message.}} Your report helps take it down faster.",
+      "reportHelps": "Your report helps take it down faster.",
+      "notReviewed": "Not yet reviewed by an analyst. Your report helps confirm it faster.",
+      "report": "Report this message",
+      "ask": "Ask Burhan about this",
+      "clicked": "I clicked the link",
+      "paid": "I paid or shared card details",
+      "checkAnother": "Check another message"
+    },
+    "signs": {
+      "urgency": "Pressure to act fast",
+      "threat_penalty": "Threat if you do not act",
+      "reward_lure": "Unexpected money",
+      "payment_request": "Asks for payment or card details",
+      "credential_request": "Asks for a password or code",
+      "suspicious_link": "Link not on the official list",
+      "lookalike_domain": "Look-alike address",
+      "sender_mismatch": "Sender name does not match",
+      "unofficial_channel": "Not an official channel",
+      "shortened_link": "Shortened link",
+      "hidden_characters": "Hidden characters",
+      "seal_missing": "No Burhan code",
+      "seal_mismatch": "Burhan code does not match",
+      "warning": "Warning",
+      "serious": "Serious",
+      "warningLong": "Warning sign",
+      "seriousLong": "Serious warning sign"
+    },
+    "sheet": {
+      "inYourMessage": "In your message:",
+      "officialAddress": "The official address is <ev>{address}</ev>",
+      "close": "Close"
+    },
+    "feedback": {
+      "title": "Was this wrong?",
+      "lead": "Tell us what Burhan got wrong. A person will review it.",
+      "choice": {
+        "genuine": "It is genuine",
+        "scam": "It is a scam",
+        "other": "Something else"
+      },
+      "noteLabel": "Add a note (optional)",
+      "notePlaceholder": "What did Burhan miss?",
+      "includeText": "Include the message so a person can review it",
+      "privacy": "We send only the verdict, your choice, and your note. No name, number, or contact details.",
+      "privacyWithText": "We send the verdict, your choice, your note, and the message. No name, number, or contact details.",
+      "send": "Send feedback",
+      "sending": "Sending",
+      "cancel": "Cancel",
+      "sent": "Feedback sent. Thank you.",
+      "failedTitle": "We could not send this right now.",
+      "failedBody": "Nothing was sent. Try again in a moment."
+    },
+    "official": {
+      "verified": "Verified {date}.",
+      "source": "Source: <ev>{source}</ev>",
+      "open": "Open <ev>{host}</ev>"
+    },
+    "seal": {
+      "intro": "Real messages from the Fujairah Finance Department end with a Burhan code.",
+      "codeLabel": "Burhan code",
+      "codeHint": "8 characters, shown as <ev>XXXX-XXXX</ev>. The letters I, L, O and U are never used.",
+      "codeError": "A Burhan code has 8 letters and numbers. Check it and try again.",
+      "messageLabel": "Paste the full message (recommended)",
+      "senderLabel": "Sender shown on your phone (optional)",
+      "verify": "Verify",
+      "verifying": "Verifying",
+      "qr": "Scan a QR code on a letter or invoice",
+      "qrLater": "Coming later",
+      "error": {
+        "genericTitle": "We could not check this code right now.",
+        "genericBody": "Nothing was saved. Try again in a moment.",
+        "rateTitle": "Too many code checks in a short time.",
+        "rateBody": "Wait a minute, then try again."
+      },
+      "cardTitle": "Burhan Seal",
+      "validCode": "Valid code",
+      "sender": "Sender",
+      "matches": "Matches",
+      "doesNotMatch": "Does not match",
+      "messageText": "Message text",
+      "issued": "Issued",
+      "expires": "Expires",
+      "expiredOn": "Expired on",
+      "status": "Status",
+      "statusPill": {
+        "expired": "Expired",
+        "revoked": "Withdrawn",
+        "unknown": "Not found"
+      },
+      "dateTime": "{date}, {time}",
+      "compareTitle": "Compare the messages",
+      "theyMatch": "They match",
+      "fromDepartment": "Message from the department",
+      "youPasted": "What you pasted",
+      "belongsTo": "The message this code belongs to",
+      "issuedAt": "Issued {date} at {time}",
+      "notKept": "Burhan does not keep this text.",
+      "compareHint": "Burhan compares the two letter by letter. If even one word had been changed, the seal would not match.",
+      "compareYourself": "Compare this with the message you received. If any word is different, do not trust it.",
+      "markedHint": "The marked parts are not in the real message.",
+      "mismatchBody": "The code is real, but it was issued for a different message. Scammers copy real codes onto fake messages.",
+      "senderMismatchBody": "The code is real, but it was issued for a different sender name than the one you entered. Treat the message as a scam.",
+      "expiredBody": "Do not pay from this message. Ask the department for a new one through <ev>{address}</ev>.",
+      "expiredBodyPlain": "Do not pay from this message. Ask the department for a new one through its official website.",
+      "revokedBody": "The department withdrew this code. Do not pay from this message.",
+      "unknownBody1": "Check the letters. Burhan codes never use I, L, O or U, and a round character is always the number 0.",
+      "unknownBody2": "Still not working? Treat the message as a scam and report it.",
+      "tryAgain": "Try the code again",
+      "noCodeHint": "This message uses the department's name but has no Burhan code at the end. Do not open the link or pay.",
+      "getHelp": "I clicked or paid: get help",
+      "officialChannel": "Official channel",
+      "officialWebsite": "Official website."
+    },
+    "report": {
+      "whatTitle": "What will be sent",
+      "messageFrom": "Your message",
+      "linkFound": "Link found",
+      "senderFound": "Sender found",
+      "answer": "Burhan's answer",
+      "pasteLabel": "The message you want to report",
+      "pastePlaceholder": "Paste the message here",
+      "textError": "Paste the message you want to report first.",
+      "redaction": "Email addresses, ID numbers, and card numbers in the message are removed before it is saved.",
+      "privacyTitle": "Your privacy",
+      "anonymous": "Report anonymously",
+      "anonymousHint": "On by default. We do not ask who you are.",
+      "contactLabel": "Phone or email for a reply",
+      "contactOff": "Off while you report anonymously",
+      "contactPlaceholder": "Phone number or email address",
+      "contactHintOff": "Only used if you turn anonymous reporting off and want a reply.",
+      "contactHintOn": "Optional. In this demo, contact details are not saved and nobody will reply.",
+      "consent": "I agree to share this message with the Fujairah Finance Department response team.",
+      "consentError": "Tick the box to agree before you send the report.",
+      "send": "Send report",
+      "sending": "Sending",
+      "helps": "Reports help take fake websites down faster.",
+      "toast": "Report sent",
+      "error": {
+        "genericTitle": "We could not send your report right now.",
+        "genericBody": "Nothing was sent. Try again in a moment.",
+        "rateTitle": "Too many reports in a short time.",
+        "rateBody": "Wait a minute, then try again."
+      },
+      "sentTitle": "Report sent. Thank you.",
+      "trackingLabel": "Your tracking code",
+      "trackingHint": "This code identifies your report, not you.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "campaignCount": "You are report {n} in this campaign.",
+      "campaignWorking": "The response team is already working on it.",
+      "campaignAdded": "It has been added to the case for the response team.",
+      "nextTitle": "What happens next",
+      "next": {
+        "review": "An analyst reviews the campaign",
+        "takedown": "Takedown requests go to the companies that can remove it",
+        "warn": "Burhan warns other people",
+        "doneToday": "Done today at {time}",
+        "done": "Done",
+        "next": "Next",
+        "later": "After that"
+      },
+      "backHome": "Back to home"
+    },
+    "recover": {
+      "tabsLabel": "What happened",
+      "tab": {
+        "clicked": "I clicked a link",
+        "paid": "I paid or shared card details"
+      },
+      "intro": "This happens to careful people too. Take these steps one at a time.",
+      "stepsTitle": "What to do now",
+      "progress": "{done} of {total} done",
+      "steps": {
+        "noDetails": {
+          "title": "Do not enter any details",
+          "body": "If the page asks for a card number, a password, or a code, stop there."
+        },
+        "closePage": {
+          "title": "Close the page",
+          "body": "Close the tab or the app the link opened."
+        },
+        "password": {
+          "title": "Change your password if you typed it",
+          "body": "Change it now, and anywhere else you use the same password."
+        },
+        "uaePass": {
+          "title": "If you entered UAE Pass details",
+          "body": "Contact UAE Pass support through its official channels, not through the message.",
+          "link": "Find UAE Pass in the Official Directory"
+        },
+        "bank": {
+          "title": "Call your bank now",
+          "body": "Call the number on the back of your card. Ask them to block the card."
+        },
+        "record": {
+          "title": "Write down what happened",
+          "body": "The time, the amount, and any reference number."
+        },
+        "police": {
+          "title": "Report it to the police",
+          "online": "You can report online through the Dubai Police eCrime platform",
+          "emergency": "In an emergency, call the police emergency number below."
+        },
+        "keep": {
+          "title": "Keep the scam message",
+          "body": "Do not delete it. It is your evidence."
+        }
+      },
+      "numbersLabel": "Police numbers",
+      "numbers": {
+        "emergency": "Police emergency",
+        "dubai": "Dubai Police, non-emergency",
+        "abuDhabi": "Abu Dhabi Police",
+        "alAmeen": "Al Ameen service"
+      },
+      "sourcePending": "Source not verified yet",
+      "tapToCall": "Tap a number with a source to call it. A number marked Demo placeholder is not verified yet.",
+      "reportTitle": "Report it in Burhan",
+      "reported": "Reported in Burhan. Thank you."
+    },
+    "directory": {
+      "lead": "The real websites, sender names and numbers of government entities.",
+      "searchLabel": "Search the Directory by entity name",
+      "searchPlaceholder": "Search by entity name",
+      "clear": "Clear search",
+      "matches": "{count, plural, one {{n} match for \"{query}\"} other {{n} matches for \"{query}\"}}",
+      "others": "Other entities",
+      "all": "Government entities",
+      "emptyTitle": "No official entity matches \"{query}\"",
+      "emptyBody": "A name that is not in the Directory may not belong to the government. If a message uses it, report the message and our team will look at it.",
+      "reportMessage": "Report a message",
+      "noneTitle": "The Directory is empty",
+      "noneBody": "No entities are listed yet. Check again later.",
+      "errorTitle": "We could not load the Directory right now.",
+      "errorBody": "Check your connection, then try again.",
+      "sourceNote": "Every entry shows where it came from and when it was checked.",
+      "usesSeal": "Uses Burhan Seal"
+    },
+    "entity": {
+      "simulatedPilot": "Simulated pilot",
+      "channelsTitle": "Official channels",
+      "groups": {
+        "website": "Website",
+        "sender": "SMS sender name",
+        "hotline": "Hotline",
+        "email": "Email address ending",
+        "payment": "Payment page",
+        "apps": "Apps",
+        "social": "Social accounts"
+      },
+      "noneListed": "None listed",
+      "notVerified": "Not verified yet",
+      "numberHidden": "No number is shown until it has been checked with the entity.",
+      "source": "Source: <ev>{source}</ev>",
+      "open": "Open",
+      "openLabel": "Open {host}",
+      "call": "Call",
+      "howTitle": "How to check a message from this entity",
+      "how1": "Find the last line: <ev>Burhan code: XXXX-XXXX</ev>",
+      "how2": "Enter the code in Burhan to see the real message.",
+      "how3": "No code, or the text is different? It is likely a scam.",
+      "reportPretender": "Report a message that pretends to be this entity",
+      "missingTitle": "This entity is not in the Directory",
+      "missingBody": "The link may be old, or the name may not belong to the government. Search the Directory to check.",
+      "searchDirectory": "Search the Directory"
+    },
+    "ask": {
+      "logLabel": "Conversation with Burhan",
+      "welcomeTitle": "Ask Burhan",
+      "welcomeBody": "Paste a message you are not sure about, or ask what to do next. Burhan answers about scam checks, Burhan codes, official channels, and recovery steps.",
+      "thinking": "Burhan is writing",
+      "report": "Report this",
+      "fullResult": "See the full result",
+      "promptsLabel": "Suggested questions",
+      "prompts": {
+        "real": "Is this message real?",
+        "code": "How do I check a Burhan code?",
+        "clicked": "I clicked a link. What now?"
+      },
+      "neverShare": "Never share card numbers, passwords, or one-time codes here.",
+      "placeholder": "Paste a message or ask a question",
+      "inputLabel": "Message to Burhan",
+      "send": "Send",
+      "errorTitle": "Burhan could not answer right now.",
+      "errorBody": "Your question was not saved. Try again in a moment."
+    },
+    "states": {
+      "retry": "Retry",
+      "loadingResult": "Still getting your result. This can take longer on a slow connection.",
+      "errorTitle": "Something went wrong on this screen.",
+      "errorBody": "Nothing was saved. Try again.",
+      "notFoundTitle": "This page is not part of Burhan",
+      "notFoundBody": "The link may be old or mistyped."
+    }
+  }
+}

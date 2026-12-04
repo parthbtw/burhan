@@ -1,0 +1,9 @@
+node_modules
+.next
+pnpm-lock.yaml
+*.md
+services
+data
+apps/web/lib/contracts/mocks
+design
+.taste-skill

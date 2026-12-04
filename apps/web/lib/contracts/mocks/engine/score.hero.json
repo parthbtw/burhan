@@ -1,0 +1,12 @@
+{
+  "risk": 0.9995,
+  "band": "suspicious_high",
+  "verdict": "suspicious",
+  "confidence": "high",
+  "components": {
+    "s_url": 0.91,
+    "s_msg": 0.93,
+    "s_flags": 0.9,
+    "s_lookalike": 0.6
+  }
+}

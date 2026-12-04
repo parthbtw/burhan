@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "en": "This message uses a look-alike address and pressure tactics. It is very likely a scam.",
+    "ar": "تستخدم هذه الرسالة عنواناً مشابهاً للعنوان الرسمي وأساليب ضغط. من المرجح جداً أنها احتيال."
+  },
+  "reasons": [
+    {
+      "code": "lookalike_domain",
+      "en": "The link goes to fujairah-refund.com, which is not an official government address.",
+      "ar": "الرابط يؤدي إلى fujairah-refund.com وهو ليس عنواناً حكومياً رسمياً."
+    },
+    {
+      "code": "urgency",
+      "en": "It pushes you to act within 24 hours.",
+      "ar": "تضغط عليك للتصرف خلال 24 ساعة."
+    },
+    {
+      "code": "reward_lure",
+      "en": "It promises an unexpected refund.",
+      "ar": "تعدك باسترداد مالي غير متوقع."
+    }
+  ],
+  "source": "template"
+}

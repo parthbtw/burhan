@@ -1,0 +1,9 @@
+{
+  "key": "100c62a478f8f3335c7751359239e9ac85dda420f6c9e604ff1561147a6e3e15",
+  "prompt_version": "ask-2026-11-10-v2",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-11-09T23:33:07.676Z",
+  "output": {
+    "text": "A Burhan code, or Burhan Seal, proves a government message is genuine.\nGovernment entities using it add a line at the end of their official SMS or email: “Burhan code: XXXX-XXXX”, for example 7K4Q-2M9X.\nTo check it, open “Check a Burhan code” in Burhan, enter the code, and paste the whole message.\nBurhan checks that the code matches the exact message and sender, so a code copied onto a different message fails.\nCodes expire after 30 days."
+  }
+}

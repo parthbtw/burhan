@@ -1,0 +1,45 @@
+{
+  "common": {
+    "appName": "برهان",
+    "tagline": "دليل على كل رسالة حكومية.",
+    "language": "English",
+    "demoBadge": "بيئة تجريبية: بيانات محاكاة",
+    "setupNotice": "نسخة الإعداد. الشاشات مؤقتة حتى اكتمال التصميم."
+  },
+  "landing": {
+    "verifyTitle": "برهان للتحقق",
+    "verifyBody": "للمواطنين والمقيمين والشركات والزوار. تحقق من رسالة أو رابط خلال ثوانٍ.",
+    "commandTitle": "برهان للقيادة",
+    "commandBody": "للفرق الحكومية والشركاء. اكتشف المواقع المزيفة وحقق فيها وأزلها.",
+    "open": "فتح"
+  },
+  "status": {
+    "verdict": {
+      "verified_official": "رسمي وموثّق",
+      "suspicious": "مشبوه",
+      "confirmed_fake": "احتيال مؤكد",
+      "not_verified": "غير موثّق"
+    },
+    "confidence": {
+      "high": "ثقة عالية",
+      "medium": "ثقة متوسطة",
+      "low": "ثقة منخفضة"
+    },
+    "severity": {
+      "low": "منخفضة",
+      "medium": "متوسطة",
+      "high": "عالية",
+      "critical": "حرجة"
+    },
+    "labels": {
+      "demoPlaceholder": "بيانات تجريبية مؤقتة",
+      "simulated": "محاكاة",
+      "aiGenerated": "مولّد بالذكاء الاصطناعي",
+      "replayed": "إعادة عرض",
+      "retry": "حاول مرة أخرى",
+      "loading": "جارٍ التحميل",
+      "source": "المصدر",
+      "checked": "تم التحقق في {date}"
+    }
+  }
+}

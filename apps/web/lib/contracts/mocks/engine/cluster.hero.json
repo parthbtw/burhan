@@ -1,0 +1,15 @@
+{
+  "clusters": [
+    {
+      "signal_ids": [
+        "sig_001",
+        "sig_002",
+        "sig_003"
+      ],
+      "case_id": "case_0107",
+      "link_reasons": [
+        "same_domain:fujairah-refund.com"
+      ]
+    }
+  ]
+}

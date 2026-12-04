@@ -1,0 +1,359 @@
+/*
+ * Burhan Command: layout helpers only.
+ * The look comes from app/burhan.css (the "Proof" design system). Nothing here restyles colour or
+ * type. Every rule uses logical properties, so a right-to-left layout mirrors without overrides.
+ */
+
+/* The shell wires the app fonts into the design system. */
+.c-shell {
+  --b-sans: var(--font-plex-sans), var(--font-plex-arabic), ui-sans-serif, system-ui, sans-serif;
+  --b-sans-ar: var(--font-plex-arabic), var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --b-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", Menlo, monospace;
+  flex: 1 1 auto;
+  min-height: 100dvh;
+}
+/* The sidebar stays in view while a long sheet scrolls. */
+.c-shell > .b-side {
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  max-height: 100dvh;
+  overflow-y: auto;
+}
+.c-shell .b-nav__item.is-disabled {
+  cursor: not-allowed;
+  color: var(--b-faint);
+}
+.c-shell .b-nav__item.is-disabled:hover {
+  background: none;
+}
+.c-skip {
+  position: absolute;
+  inset-inline-start: 8px;
+  top: -48px;
+  z-index: 80;
+}
+.c-skip:focus {
+  top: 8px;
+}
+
+/* Shown on one side of the 860px break only. The element keeps its own display type. */
+@media (max-width: 860px) {
+  .c-hide-phone {
+    display: none !important;
+  }
+}
+@media (min-width: 861px) {
+  .c-hide-desk {
+    display: none !important;
+  }
+}
+
+/* Search field: a real input inside the b-search frame. */
+.c-search {
+  flex: 0 1 420px;
+}
+.c-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 30px;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--b-ink);
+  font: inherit;
+}
+.c-search input::placeholder {
+  color: var(--b-muted);
+}
+.c-search:focus-within {
+  outline: 2px solid var(--b-accent);
+  outline-offset: 2px;
+}
+
+/* Floating surfaces sit above the page. */
+.c-scrim {
+  position: fixed;
+  z-index: 50;
+}
+.c-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 51;
+  margin: auto;
+  height: fit-content;
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+}
+.c-dialog--wide {
+  width: min(920px, calc(100% - 32px));
+}
+.c-drawer {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-start: 0;
+  z-index: 51;
+  display: flex;
+  flex-direction: column;
+  width: min(300px, 100%);
+  background: var(--b-surface);
+  box-shadow: var(--b-float);
+}
+.c-drawer__nav {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0 8px;
+}
+.c-drawer .b-nav__item,
+.c-drawer .b-menu__item {
+  min-height: 44px;
+}
+.c-drawer__persona {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  max-height: 46%;
+  overflow-y: auto;
+  border-top: 1px solid var(--b-border);
+  padding: 6px 8px 12px;
+}
+.c-menu-pos {
+  z-index: 60;
+}
+.c-shell .b-menu__item[data-highlighted] {
+  background: var(--b-active);
+}
+.c-shell .b-menu__item[disabled] {
+  cursor: default;
+}
+.c-toasts {
+  position: fixed;
+  inset-inline: 16px;
+  bottom: 20px;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+/* Count-card filters (Cases). */
+.c-filter {
+  font: inherit;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+  padding: 14px 16px;
+}
+.c-filter > span {
+  display: block;
+}
+/* Pastel edition (D-31): the selected count card is black with white text; the rest stay white. */
+.c-filter[aria-pressed="true"] {
+  border-color: var(--b-brand);
+  background: var(--b-brand);
+  color: #ffffff;
+}
+.c-filter[aria-pressed="true"] .b-label,
+.c-filter[aria-pressed="true"] .b-muted,
+.c-filter[aria-pressed="true"] .b-small {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.c-actions:empty {
+  display: none;
+}
+.c-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.c-nowrap {
+  white-space: nowrap;
+}
+.c-linkbtn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--b-accent);
+  font: inherit;
+  cursor: pointer;
+}
+.c-linkbtn:hover {
+  text-decoration: underline;
+}
+.c-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.c-rowbtn {
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+tr.c-pick {
+  cursor: pointer;
+}
+.c-iconbtn-sm {
+  width: 28px;
+  height: 28px;
+}
+
+/* Charts and the network map are drawn by libraries into these frames. */
+.c-chart {
+  width: 100%;
+  height: 210px;
+}
+.c-chart .recharts-surface:focus {
+  outline: none;
+}
+.c-cy {
+  width: 100%;
+  height: 620px;
+}
+.c-cy--mini {
+  height: 320px;
+}
+.c-range {
+  display: block;
+  width: 100%;
+  margin: 10px 0 4px;
+  accent-color: var(--b-accent);
+}
+
+/* Phone widths (designs C30 to C33): one column, 44px targets, full-width actions. */
+@media (max-width: 860px) {
+  .c-shell .b-top {
+    padding: 0 12px 0 2px;
+    gap: 4px;
+    flex-wrap: nowrap;
+  }
+  .c-shell .b-btn,
+  .c-shell .b-chip,
+  .c-shell .b-tab,
+  .c-shell .b-input,
+  .c-shell .b-select,
+  .c-shell .b-seg__item {
+    min-height: 44px;
+  }
+  .c-shell .b-iconbtn.c-iconbtn-sm {
+    width: 44px;
+    height: 44px;
+  }
+  .c-shell .b-tabs {
+    margin-inline: -16px;
+    padding-inline: 16px;
+  }
+  .c-shell .b-titlebar > .b-btn,
+  .c-shell .b-titlebar > .c-actions {
+    flex: 1 1 100%;
+  }
+  .c-shell .c-actions > .b-btn {
+    flex: 1 1 100%;
+  }
+  .c-shell .b-tablewrap > .b-table {
+    min-width: 640px;
+  }
+  .c-shell .b-card {
+    padding: 16px;
+  }
+  .c-shell .b-card.b-card--flush {
+    padding: 0;
+  }
+  .c-shell .b-card--flush .b-table th:first-child,
+  .c-shell .b-card--flush .b-table td:first-child {
+    padding-inline-start: 16px;
+  }
+  .c-shell .b-card--flush .b-table th:last-child,
+  .c-shell .b-card--flush .b-table td:last-child {
+    padding-inline-end: 16px;
+  }
+  .c-shell .b-kpi {
+    padding: 14px;
+  }
+  .c-shell .b-kpis.c-kpis-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .c-shell .b-kpis.c-kpis-3 .b-kpi {
+    border-inline-start: 0;
+  }
+  .c-shell .b-kpis.c-kpis-3 .b-kpi:nth-child(n + 2) {
+    border-top: 1px solid var(--b-rule);
+  }
+  .c-cy {
+    height: 440px;
+  }
+  .c-seg-wide {
+    display: flex;
+  }
+  .c-seg-wide .b-seg__item {
+    flex: 1;
+  }
+  [data-chart][data-pick="false"] {
+    display: none;
+  }
+}
+.c-kpis-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+/* A danger button on a blush tile would melt into it: give it a white face there. */
+[class*="b-tile--"] .b-btn--danger {
+  background: var(--b-surface);
+}
+/* KPI cells as separate pastel tiles (D-31, Overview). */
+.b-kpis.c-kpi-tiles {
+  gap: 12px;
+  background: transparent;
+}
+.b-kpis.c-kpi-tiles .b-kpi {
+  border-radius: var(--b-r-md);
+}
+
+/* Printing the Evidence Pack: the document only. */
+@media print {
+  .c-shell > .b-side,
+  .c-shell .b-top,
+  .c-noprint {
+    display: none !important;
+  }
+  .c-shell.b-app {
+    background: #ffffff;
+  }
+  .c-shell .b-sheet {
+    margin: 0;
+    border: 0;
+  }
+  .c-shell .b-page {
+    padding: 0;
+    max-width: none;
+  }
+  .c-shell .b-grid--main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .c-print-doc {
+    border: 0;
+    padding: 0 !important;
+  }
+}
+
+/* Pastel edition (D-31): periwinkle text reaches 4.5:1 only on white, so text links on the lilac
+   ground, in banners, and on pastel tiles use the deeper periwinkle ink. */
+.c-shell a:not([class]),
+.c-shell a.b-ev {
+  color: var(--b-accent-ink);
+}
+/* A count inside a selected (black) chip. */
+.c-shell .b-chip.is-selected .b-small {
+  color: #ffffff;
+}

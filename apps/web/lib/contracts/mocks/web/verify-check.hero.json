@@ -1,0 +1,119 @@
+{
+  "check_id": "chk_mock_hero",
+  "input_type": "sms",
+  "text": "Fujairah Finance Dept: You have a pending fee refund of AED 350. Claim it within 24 hours or it will be cancelled: https://fujairah-refund.com/claim",
+  "verdict": "confirmed_fake",
+  "risk_score": 0.94,
+  "confidence": "high",
+  "title": {
+    "en": "Confirmed fake",
+    "ar": "احتيال مؤكد"
+  },
+  "summary": {
+    "en": "This message is part of a confirmed scam campaign pretending to be the Fujairah Finance Department.",
+    "ar": "هذه الرسالة جزء من حملة احتيال مؤكدة تنتحل صفة دائرة المالية في الفجيرة."
+  },
+  "reasons": [
+    {
+      "code": "confirmed_indicator",
+      "en": "The link fujairah-refund.com was confirmed as fake by a government analyst (case BRH-2026-0107).",
+      "ar": "أكد محلل حكومي أن الرابط fujairah-refund.com مزيف (القضية BRH-2026-0107)."
+    },
+    {
+      "code": "lookalike_domain",
+      "en": "The address imitates the official one, fujairah.ae.",
+      "ar": "العنوان يقلد العنوان الرسمي fujairah.ae."
+    },
+    {
+      "code": "urgency",
+      "en": "It pushes you to act within 24 hours.",
+      "ar": "تضغط عليك للتصرف خلال 24 ساعة."
+    },
+    {
+      "code": "reward_lure",
+      "en": "It promises an unexpected refund.",
+      "ar": "تعدك باسترداد مالي غير متوقع."
+    }
+  ],
+  "highlights": [
+    {
+      "start": 42,
+      "end": 63,
+      "text": "fee refund of AED 350",
+      "category": "reward_lure",
+      "severity": "medium",
+      "explanation": {
+        "en": "Scammers promise refunds or prizes you were not expecting.",
+        "ar": "يعد المحتالون باسترداد أموال أو جوائز لم تكن تتوقعها."
+      }
+    },
+    {
+      "start": 74,
+      "end": 89,
+      "text": "within 24 hours",
+      "category": "urgency",
+      "severity": "medium",
+      "explanation": {
+        "en": "Scammers rush you so you do not stop to check.",
+        "ar": "يستعجلك المحتالون حتى لا تتوقف للتحقق."
+      }
+    },
+    {
+      "start": 93,
+      "end": 113,
+      "text": "it will be cancelled",
+      "category": "threat_penalty",
+      "severity": "medium",
+      "explanation": {
+        "en": "Threats of losing something are a common pressure tactic.",
+        "ar": "التهديد بخسارة شيء ما أسلوب ضغط شائع."
+      }
+    },
+    {
+      "start": 123,
+      "end": 142,
+      "text": "fujairah-refund.com",
+      "category": "lookalike_domain",
+      "severity": "critical",
+      "explanation": {
+        "en": "This address looks like an official one but is not. The official address is fujairah.ae.",
+        "ar": "هذا العنوان يشبه العنوان الرسمي لكنه ليس رسمياً. العنوان الرسمي هو fujairah.ae."
+      }
+    },
+    {
+      "start": 0,
+      "end": 21,
+      "text": "Fujairah Finance Dept",
+      "category": "seal_missing",
+      "severity": "medium",
+      "explanation": {
+        "en": "Messages from this department carry a Burhan code. This one does not.",
+        "ar": "رسائل هذه الدائرة تحمل رمز برهان. هذه الرسالة لا تحمله."
+      }
+    }
+  ],
+  "official_alternative": {
+    "entity_slug": "fujairah-finance",
+    "channel_type": "website_url",
+    "value": "https://fujairah.ae",
+    "label": {
+      "en": "Official Fujairah Government portal",
+      "ar": "البوابة الرسمية لحكومة الفجيرة"
+    },
+    "source_url": "https://fujairah.ae/en/pages/FrequentlyAskedQuestions.aspx",
+    "is_placeholder": false
+  },
+  "seal": null,
+  "case_ref": "BRH-2026-0107",
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "fujairah-refund.com",
+      "status": "confirmed_fake"
+    }
+  ],
+  "model_versions": {
+    "url": "mock-url-0",
+    "message": "mock-msg-0"
+  }
+}

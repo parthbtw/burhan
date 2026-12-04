@@ -1,0 +1,44 @@
+{
+  "registrable_domain": "fujairah-refund.com",
+  "score": 0.91,
+  "model_version": "mock-url-0",
+  "features": {
+    "length": 19,
+    "hyphen_count": 1,
+    "digit_count": 0,
+    "tld": "com",
+    "has_brand_token": true,
+    "has_suspicious_keyword": true,
+    "is_idn": false
+  },
+  "red_flags": [
+    {
+      "category": "lookalike_domain",
+      "matched_text": "fujairah-refund.com",
+      "start": 8,
+      "end": 27,
+      "severity": "critical",
+      "reason_code": "lookalike_combosquat"
+    }
+  ],
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "fujairah-refund.com",
+      "display_value": "fujairah-refund.com"
+    },
+    {
+      "type": "url",
+      "value": "https://fujairah-refund.com/claim",
+      "display_value": "https://fujairah-refund.com/claim"
+    }
+  ],
+  "nearest_official": {
+    "official_domain": "fujairah.ae",
+    "entity_slug": "fujairah-finance",
+    "distance": 10,
+    "skeleton_distance": 10,
+    "similarity": 0.62,
+    "technique": "combosquat"
+  }
+}

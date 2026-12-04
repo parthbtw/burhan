@@ -1,0 +1,45 @@
+{
+  "common": {
+    "appName": "Burhan",
+    "tagline": "Proof for every government message.",
+    "language": "العربية",
+    "demoBadge": "Demo environment: simulated data",
+    "setupNotice": "Setup build. Screens are placeholders until the design pass."
+  },
+  "landing": {
+    "verifyTitle": "Burhan Verify",
+    "verifyBody": "For citizens, residents, businesses, and visitors. Check a message or link in seconds.",
+    "commandTitle": "Burhan Command",
+    "commandBody": "For government teams and partners. Detect, investigate, and take down fakes.",
+    "open": "Open"
+  },
+  "status": {
+    "verdict": {
+      "verified_official": "Verified official",
+      "suspicious": "Suspicious",
+      "confirmed_fake": "Confirmed fake",
+      "not_verified": "Not verified"
+    },
+    "confidence": {
+      "high": "High confidence",
+      "medium": "Medium confidence",
+      "low": "Low confidence"
+    },
+    "severity": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "critical": "Critical"
+    },
+    "labels": {
+      "demoPlaceholder": "Demo placeholder",
+      "simulated": "simulated",
+      "aiGenerated": "AI generated",
+      "replayed": "Replayed",
+      "retry": "Try again",
+      "loading": "Loading",
+      "source": "Source",
+      "checked": "Checked {date}"
+    }
+  }
+}

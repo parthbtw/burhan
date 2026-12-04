@@ -1,0 +1,675 @@
+{
+  "officials": [
+    {
+      "domain": "fujairah.ae",
+      "entity_slug": "fujairah-finance"
+    },
+    {
+      "domain": "fujairah.ae",
+      "entity_slug": "fujairah-government"
+    }
+  ],
+  "listed": [
+    "mof.gov.ae",
+    "tax.gov.ae",
+    "tdra.gov.ae",
+    "uaepass.ae"
+  ],
+  "cases": [
+    {
+      "text": "Fujairah Finance Dept: You have a pending fee refund of AED 350. Claim it within 24 hours or it will be cancelled: https://fujairah-refund.com/claim",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairah-refund.com",
+          "registrable": "fujairah-refund.com",
+          "url": "https://fujairah-refund.com/claim",
+          "host_span": [
+            123,
+            142
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "reward_lure",
+          42,
+          63,
+          "fee refund of AED 350",
+          "reward_refund"
+        ],
+        [
+          "urgency",
+          74,
+          89,
+          "within 24 hours",
+          "urgency_deadline"
+        ],
+        [
+          "threat_penalty",
+          93,
+          113,
+          "it will be cancelled",
+          "threat_cancellation"
+        ],
+        [
+          "lookalike_domain",
+          123,
+          142,
+          "fujairah-refund.com",
+          "lookalike_combosquat"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "combosquat",
+        10,
+        0.47
+      ]
+    },
+    {
+      "text": "دائرة المالية بالفجيرة: لديك استرداد رسوم معلق بقيمة 350 درهماً. طالب به خلال 24 ساعة وإلا سيتم إلغاؤه: https://fujairah-refund.com/claim",
+      "language": "ar",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairah-refund.com",
+          "registrable": "fujairah-refund.com",
+          "url": "https://fujairah-refund.com/claim",
+          "host_span": [
+            112,
+            131
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "reward_lure",
+          29,
+          63,
+          "استرداد رسوم معلق بقيمة 350 درهماً",
+          "reward_refund"
+        ],
+        [
+          "urgency",
+          73,
+          85,
+          "خلال 24 ساعة",
+          "urgency_deadline"
+        ],
+        [
+          "threat_penalty",
+          91,
+          102,
+          "سيتم إلغاؤه",
+          "threat_cancellation"
+        ],
+        [
+          "lookalike_domain",
+          112,
+          131,
+          "fujairah-refund.com",
+          "lookalike_combosquat"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "combosquat",
+        10,
+        0.47
+      ]
+    },
+    {
+      "text": "Fujairah Finance Dept: You have a pending fee refund of AED 350. Claim it within 24 hours or it will be cancelled: https://fujairah-refund.com/claim Burhan code: 7K4Q-2M9X",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairah-refund.com",
+          "registrable": "fujairah-refund.com",
+          "url": "https://fujairah-refund.com/claim",
+          "host_span": [
+            123,
+            142
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": "7K4Q2M9X",
+      "red_flags": [
+        [
+          "reward_lure",
+          42,
+          63,
+          "fee refund of AED 350",
+          "reward_refund"
+        ],
+        [
+          "urgency",
+          74,
+          89,
+          "within 24 hours",
+          "urgency_deadline"
+        ],
+        [
+          "threat_penalty",
+          93,
+          113,
+          "it will be cancelled",
+          "threat_cancellation"
+        ],
+        [
+          "lookalike_domain",
+          123,
+          142,
+          "fujairah-refund.com",
+          "lookalike_combosquat"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "combosquat",
+        10,
+        0.47
+      ]
+    },
+    {
+      "text": "Fujairah Finance Department: Your trade licence fee of AED 1,200 is due on 30 Nov 2026. Pay only through fujairah.ae. Burhan code: 7K4Q-2M9X",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairah.ae",
+          "registrable": "fujairah.ae",
+          "url": null,
+          "host_span": [
+            105,
+            116
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": "7K4Q2M9X",
+      "red_flags": [],
+      "nearest": null
+    },
+    {
+      "text": "Fujairah Finance: update your payment details to receive your refund: https://fujairahpay.com/update",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairahpay.com",
+          "registrable": "fujairahpay.com",
+          "url": "https://fujairahpay.com/update",
+          "host_span": [
+            78,
+            93
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "payment_request",
+          30,
+          45,
+          "payment details",
+          "payment_card"
+        ],
+        [
+          "reward_lure",
+          62,
+          68,
+          "refund",
+          "reward_refund"
+        ],
+        [
+          "lookalike_domain",
+          78,
+          93,
+          "fujairahpay.com",
+          "lookalike_combosquat"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "combosquat",
+        6,
+        0.6
+      ]
+    },
+    {
+      "text": "URGENT: your account will be suspended. Verify your account at hxxps://fujairah-pay[.]xyz/login now",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairah-pay.xyz",
+          "registrable": "fujairah-pay.xyz",
+          "url": "https://fujairah-pay.xyz/login",
+          "host_span": [
+            71,
+            89
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "urgency",
+          0,
+          6,
+          "URGENT",
+          "urgency_now"
+        ],
+        [
+          "threat_penalty",
+          8,
+          38,
+          "your account will be suspended",
+          "threat_cancellation"
+        ],
+        [
+          "credential_request",
+          40,
+          59,
+          "Verify your account",
+          "credential_login"
+        ],
+        [
+          "lookalike_domain",
+          71,
+          89,
+          "fujairah-pay[.]xyz",
+          "lookalike_combosquat"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "combosquat",
+        7,
+        0.56
+      ]
+    },
+    {
+      "text": "Pay now to IBAN AE00 0331 2345 6789 0123 456 or call 050 123 4567 today only",
+      "language": "en",
+      "bare": false,
+      "links": [],
+      "phones": [
+        "+971501234567"
+      ],
+      "ibans": [
+        [
+          "AE000331234567890123456",
+          false
+        ]
+      ],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "payment_request",
+          0,
+          7,
+          "Pay now",
+          "payment_now"
+        ],
+        [
+          "urgency",
+          66,
+          76,
+          "today only",
+          "urgency_now"
+        ]
+      ],
+      "nearest": null
+    },
+    {
+      "text": "عاجل: أدخل رمز التحقق وكلمة المرور على fujalrah.ae الآن",
+      "language": "ar",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujalrah.ae",
+          "registrable": "fujalrah.ae",
+          "url": null,
+          "host_span": [
+            39,
+            50
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "urgency",
+          0,
+          4,
+          "عاجل",
+          "urgency_now"
+        ],
+        [
+          "credential_request",
+          11,
+          21,
+          "رمز التحقق",
+          "credential_code"
+        ],
+        [
+          "lookalike_domain",
+          39,
+          50,
+          "fujalrah.ae",
+          "lookalike_homoglyph"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "homoglyph",
+        1,
+        0.91
+      ]
+    },
+    {
+      "text": "ربحت جائزة نقدية! اتصل ٠٥٠١٢٣٤٥٦٧ فورا",
+      "language": "ar",
+      "bare": false,
+      "links": [],
+      "phones": [
+        "+971501234567"
+      ],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "reward_lure",
+          0,
+          4,
+          "ربحت",
+          "reward_prize"
+        ],
+        [
+          "urgency",
+          34,
+          38,
+          "فورا",
+          "urgency_now"
+        ]
+      ],
+      "nearest": null
+    },
+    {
+      "text": "Your parcel is waiting bit.ly/3xYzAbc enter your card details",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "bit.ly",
+          "registrable": "bit.ly",
+          "url": "https://bit.ly/3xYzAbc",
+          "host_span": [
+            23,
+            29
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "shortened_link",
+          23,
+          29,
+          "bit.ly",
+          "shortened_link"
+        ],
+        [
+          "payment_request",
+          38,
+          53,
+          "enter your card",
+          "payment_card"
+        ]
+      ],
+      "nearest": null
+    },
+    {
+      "text": "Hello​, your refund of AED 99 is ready at fujairah.ae.secure-pay.xyz",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairah.ae.secure-pay.xyz",
+          "registrable": "secure-pay.xyz",
+          "url": null,
+          "host_span": [
+            42,
+            68
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "hidden_characters",
+          5,
+          5,
+          "",
+          "hidden_characters"
+        ],
+        [
+          "reward_lure",
+          13,
+          29,
+          "refund of AED 99",
+          "reward_refund"
+        ],
+        [
+          "lookalike_domain",
+          42,
+          68,
+          "fujairah.ae.secure-pay.xyz",
+          "lookalike_subdomain_abuse"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "subdomain_abuse",
+        11,
+        0.21
+      ]
+    },
+    {
+      "text": "https://fujairah-refund.com/claim",
+      "language": "en",
+      "bare": true,
+      "links": [
+        {
+          "host": "fujairah-refund.com",
+          "registrable": "fujairah-refund.com",
+          "url": "https://fujairah-refund.com/claim",
+          "host_span": [
+            8,
+            27
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "lookalike_domain",
+          8,
+          27,
+          "fujairah-refund.com",
+          "lookalike_combosquat"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "combosquat",
+        10,
+        0.47
+      ]
+    },
+    {
+      "text": "Meeting moved to 3pm, see you there.",
+      "language": "en",
+      "bare": false,
+      "links": [],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [],
+      "nearest": null
+    },
+    {
+      "text": "Contact us at help@fujairah-refund.com for a tax refund of Dhs 1,500",
+      "language": "en",
+      "bare": false,
+      "links": [],
+      "phones": [],
+      "ibans": [],
+      "emails": [
+        "help@fujairah-refund.com"
+      ],
+      "seal": null,
+      "red_flags": [
+        [
+          "reward_lure",
+          45,
+          68,
+          "tax refund of Dhs 1,500",
+          "reward_refund"
+        ]
+      ],
+      "nearest": null
+    },
+    {
+      "text": "Final notice: legal action and a travel ban will follow. Visit http://203.0.113.24:8080/pay",
+      "language": "en",
+      "bare": false,
+      "links": [
+        {
+          "host": "203.0.113.24",
+          "registrable": "203.0.113.24",
+          "url": "http://203.0.113.24:8080/pay",
+          "host_span": [
+            70,
+            82
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "urgency",
+          0,
+          12,
+          "Final notice",
+          "urgency_now"
+        ],
+        [
+          "threat_penalty",
+          14,
+          26,
+          "legal action",
+          "threat_legal"
+        ],
+        [
+          "suspicious_link",
+          70,
+          82,
+          "203.0.113.24",
+          "link_not_in_registry"
+        ]
+      ],
+      "nearest": null
+    },
+    {
+      "text": "دائرة المالية: سيتم إيقاف حسابك. ادفع الآن عبر fujairah-fees.net",
+      "language": "ar",
+      "bare": false,
+      "links": [
+        {
+          "host": "fujairah-fees.net",
+          "registrable": "fujairah-fees.net",
+          "url": null,
+          "host_span": [
+            47,
+            64
+          ]
+        }
+      ],
+      "phones": [],
+      "ibans": [],
+      "emails": [],
+      "seal": null,
+      "red_flags": [
+        [
+          "threat_penalty",
+          15,
+          25,
+          "سيتم إيقاف",
+          "threat_cancellation"
+        ],
+        [
+          "payment_request",
+          33,
+          42,
+          "ادفع الآن",
+          "payment_now"
+        ],
+        [
+          "lookalike_domain",
+          47,
+          64,
+          "fujairah-fees.net",
+          "lookalike_combosquat"
+        ]
+      ],
+      "nearest": [
+        "fujairah.ae",
+        "combosquat",
+        7,
+        0.59
+      ]
+    }
+  ]
+}

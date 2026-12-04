@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "candidate": "fujairah-refund.com",
+      "registered": true,
+      "registered_at": "2026-11-08T03:12:00Z",
+      "registrar": "Domain Registrar (simulated)",
+      "has_dns": true,
+      "has_mx": false,
+      "has_website": true,
+      "has_cert": true,
+      "cert_first_seen_at": "2026-11-08T04:02:00Z",
+      "page_title": "Fee Refund Portal",
+      "risk": "critical",
+      "simulated": true
+    },
+    {
+      "candidate": "fujairah-fees.net",
+      "registered": true,
+      "registered_at": "2026-11-08T03:15:00Z",
+      "registrar": "Domain Registrar (simulated)",
+      "has_dns": true,
+      "has_mx": true,
+      "has_website": false,
+      "has_cert": false,
+      "cert_first_seen_at": null,
+      "page_title": null,
+      "risk": "warning",
+      "simulated": true
+    },
+    {
+      "candidate": "fujirah.ae",
+      "registered": false,
+      "registered_at": null,
+      "registrar": null,
+      "has_dns": false,
+      "has_mx": false,
+      "has_website": false,
+      "has_cert": false,
+      "cert_first_seen_at": null,
+      "page_title": null,
+      "risk": "unregistered",
+      "simulated": true
+    }
+  ]
+}

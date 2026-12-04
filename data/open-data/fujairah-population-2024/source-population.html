@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page -Population Statistics</title>
+    <link href="/population2024/Content/css?v=XrM_i-qL7ntkoyZchCNCLeeyZEN21k6m7X1mfUibzPs1" rel="stylesheet"/>
+
+    <script src="/population2024/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
+
+</head>
+<body>
+    <div class="navbar navbar-default navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+               
+            </div>
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <li class="menu-item dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Population</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/population2024/">Population</a></li>
+                            <li><a href="/population2024/Home/DependancyRatio">Dependancy Ratio</a></li>
+                            <li><a href="/population2024/Home/PoplationDensity">Poplation Density</a></li>
+                            <li><a href="/population2024/Home/MedianAge">Median Age</a></li>
+                            <li><a href="/population2024/Home/Sexratio">Sex Ratio</a></li>
+
+
+                        </ul>
+                    </li>
+                    <li class="menu-item dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Marriage</a>
+                        <ul class="dropdown-menu">
+
+                            <li><a href="/population2024/Marriage">Registered Marraiage Contrcat</a></li>
+                            <li><a href="/population2024/Marriage/Averageageatmarriage">Average Age at Marriage</a></li>
+
+                            <li><a href="/population2024/Marriage/EarlyMarriageRate">Early Marriage Rate</a></li>
+                            <li><a href="/population2024/Marriage/Medianageatmarriage">Median Age at Marriage</a></li>
+                            <li><a href="/population2024/Marriage/CrudeMarriageRate">Crude Marriage Rate</a></li>
+                            <li><a href="/population2024/Marriage/GeneralMarriageRate">General Marriage Rate</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="menu-item dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Divorce</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/population2024/Marriage/RegisteredDivorceCertificates">Registered Divorce Certificates</a></li>
+                            <li><a href="/population2024/Marriage/Averageageatdivorce">Average Age at Divorce</a></li>
+                            <li><a href="/population2024/Marriage/Medianageatdivorce">Median Age at Divorce</a></li>
+                            <li><a href="/population2024/Marriage/CrudedivorceRate">Crude Divorce Rate</a></li>
+                            <li><a href="/population2024/Marriage/GeneraldivorceRate">General Divorce Rate</a></li>
+
+                        </ul>
+                    </li>
+
+
+
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="container body-content">
+        
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+    .centered {
+        text-align: center;
+        vertical-align: middle;
+    }
+   </style>
+
+
+
+
+    <div class="row" >
+    <div class="col-md-6" >
+    <h2 > <strong > Population Statistics</strong > </h2 >
+
+    <table class="table table-bordered table-responsive table-striped" >
+    <thead >
+    <tr bgcolor="#800000" style="color:white;">
+    <th class="centered"> Indicator Name</th >
+    <th class="centered"> Detail</th >
+    <th class="centered"> Value</th >
+    </tr >
+    </thead >
+    <tbody >
+    <tr class="centered" >
+    <td class="merged" rowspan="5" > <strong style="font-size:16px;" > Population</strong > </td >
+    <td > Emarati - Male</td >
+    <td > 53, 346</td >
+    </tr >
+    <tr class="centered">
+    <td > Emarati - Female</td >
+    <td > 54, 172</td >
+    </tr >
+    <tr class="centered">
+    <td > Non Emarati - Male</td >
+    <td > 152, 051</td >
+    </tr >
+    <tr class="centered">
+    <td > Non Emarati - Female</td >
+    <td > 55, 260</td >
+    </tr >
+    <tr class="total-row centered" >
+    <td > <strong > Total</strong > </td >
+    <td > <strong > 314, 829</strong > </td >
+    </tr >
+    </tbody >
+    </table >
+    <canvas id="populationChartE" width="600" height="440" > </canvas >
+    </div >
+    <div class="col-md-6" >
+    <h2 style="float:right" > <strong > إحصائية عدد السكان</strong > </h2 >
+
+    <table class="table table-bordered table-responsive table-striped" >
+    <thead >
+    <tr bgcolor="#800000" style="color:white;" class="centered">
+
+
+    <th class="centered" > القيمة</th >
+    <th class="centered" > التفصيل</th >
+    <th class="centered" > اسم المؤشر</th >
+    </tr >
+    </thead >
+    <tbody >
+    <tr class="centered">
+
+    <td > 53, 346</td >
+    <td > إماراتي ذكر</td >
+    <td class="merged" rowspan="5" > <strong style="font-size:16px" > عدد السكان</strong > </td >
+    </tr >
+    <tr class="centered">
+
+    <td > 54, 172</td >
+    <td > إماراتي أنثى</td >
+    </tr >
+    <tr class="centered">
+
+    <td > 152, 051</td >
+    <td > غير إماراتي ذكر</td >
+    </tr >
+    <tr class="centered">
+
+    <td > 55, 260</td >
+    <td > غير إماراتي أنثى</td >
+    </tr >
+    <tr class="total-row centered" >
+
+    <td > <strong > 314, 829</strong > </td >
+    <td > <strong > المجموع</strong > </td >
+    </tr >
+    </tbody >
+    </table >
+    <canvas id="populationChartA" width="600" height="400" > </canvas >
+    </div >
+    </div >
+
+    <script >
+    const ctx = document.getElementById('populationChartE').getContext('2d');
+
+    const data = {
+        labels: [
+            'Emarati - Male',
+            'Emarati - Female',
+            'Non Emarati - Male',
+            'Non Emarati - Female'
+        ], datasets: [{
+            data: [53346, 54172, 152051, 55260],
+            backgroundColor: ['#7d7d7d', '#ff7f0e', '#2ca02c', '#d62728'],
+            borderRadius: 6,
+            borderWidth: 1
+        }]
+    }
+
+    ;
+
+    const config = {
+        type: 'bar', data: data, options:
+
+    {
+        responsive: true, plugins:
+
+    {
+        legend:
+
+    {
+        display: false
+    }
+
+    ,
+    title: {
+        display: false
+    }
+
+    }
+
+    ,
+    scales: {
+        y:
+
+    {
+        beginAtZero: true, ticks:
+
+    {
+        font:
+
+    {
+        size: 16
+    }
+
+    }
+    }
+
+    ,
+    x: {
+        ticks:
+
+    {
+        font:
+
+    {
+        size: 16
+    }
+
+    }
+    }
+    }
+    }
+    }
+
+    ;
+
+    new Chart(ctx, config);
+    </script >
+    <script >
+    const ctxA = document.getElementById('populationChartA').getContext('2d');
+
+    const dataA = {
+        labels: [
+            'إماراتي ذكر',
+            'إماراتي أنثى',
+            'غير إماراتي ذكر',
+            'غير إماراتي أنثى'
+        ], datasets: [{
+            data: [53346, 54172, 152051, 55260],
+            backgroundColor: ['#7d7d7d', '#ff7f0e', '#2ca02c', '#d62728'],
+            borderRadius: 6,
+            borderWidth: 1
+        }]
+    }
+
+    ;
+
+    const configA = {
+        type: 'bar', data: dataA, options:
+
+    {
+        responsive: true, plugins:
+
+    {
+        legend:
+
+    {
+        display: false
+    }
+
+    ,
+    title: {
+        display: false
+    }
+
+    }
+
+    ,
+    scales: {
+        y:
+
+    {
+        beginAtZero: true, ticks:
+
+    {
+        font:
+
+    {
+        size: 16
+    }
+
+    }
+    }
+
+    ,
+    x: {
+        ticks:
+
+    {
+        font:
+
+    {
+        size: 16
+    }
+
+    }
+    }
+    }
+    }
+    }
+    ;
+
+    new Chart(ctxA, configA);
+    </script >
+
+        <hr />
+        <footer>
+            
+        </footer>
+    </div>
+
+    <script src="/population2024/bundles/jquery?v=2u0aRenDpYxArEyILB59ETSCA2cfQkSMlxb6jbMBqf81"></script>
+
+    <script src="/population2024/bundles/bootstrap?v=lescQEuG5u4jd-GcVDBcbpUOSyTDIg0Kk9zHDX55GCw1"></script>
+
+    
+</body>
+</html>

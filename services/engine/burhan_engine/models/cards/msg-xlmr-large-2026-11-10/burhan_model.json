@@ -1,0 +1,45 @@
+{
+  "version": "msg-xlmr-large-2026-11-10",
+  "base_model": "FacebookAI/xlm-roberta-large",
+  "max_length": 256,
+  "temperature": 1.8659975103676458,
+  "threshold": 0.7931392195021587,
+  "labels": [
+    "legit",
+    "scam"
+  ],
+  "input_names": [
+    "input_ids",
+    "attention_mask"
+  ],
+  "positive_index": 1,
+  "metrics_summary": {
+    "test_rows": 39956,
+    "test_macro_f1": 0.9863205301656082,
+    "test_f1": 0.9819584787800845,
+    "test_precision": 0.9850350165868043,
+    "test_recall": 0.9789010989010989,
+    "test_roc_auc": 0.9982177327474977,
+    "test_pr_auc": 0.9968211539989696,
+    "test_macro_f1_en": 0.987350039639374,
+    "test_macro_f1_ar": 0.9828736266520299,
+    "tfidf_reference_test_macro_f1": 0.9673446774595598,
+    "engine_fallback_test_macro_f1": 0.9703,
+    "onnx_int8_test_macro_f1": 0.9859485097190144,
+    "onnx_int8_decision_agreement": 0.996,
+    "onnx_int8_max_prob_diff": 0.6479861403135858,
+    "test_ece_calibrated": 0.005011146517995824,
+    "threshold_precision_0_95": 0.05615309827640162,
+    "latency_ms_p50": 51.32278699966264,
+    "val_selection_score": 0.9848430380136942
+  },
+  "output_name": "logits",
+  "pad_token_id": 1,
+  "onnx_opset": 17,
+  "quantization": "onnxruntime quantize_dynamic, int8 weights, per channel",
+  "created_at": "2026-11-10T16:41:59+04:00",
+  "sha256": {
+    "model.onnx": "f922b6b65dd5a375c2449dbc153c490875ade832cc5649c55de3c552ee14ded6",
+    "tokenizer.json": "14c7e8bf7d9b58ca061fcda93bc8d0eedd1a51ffc3af01a1ba1ef54e2154887e"
+  }
+}

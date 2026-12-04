@@ -1,0 +1,8 @@
+{
+  "kty": "OKP",
+  "crv": "Ed25519",
+  "x": "AakedK34_cDhplFvSW7Nz764sHNKEc9EaA3XOuI7GE4",
+  "kid": "fujairah-finance-2026-11",
+  "use": "sig",
+  "alg": "EdDSA"
+}

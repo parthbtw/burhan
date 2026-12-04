@@ -1,0 +1,44 @@
+{
+  "version": "msg-tiny-xlmr-2026-11-10",
+  "base_model": "hf-internal-testing/tiny-xlm-roberta",
+  "max_length": 48,
+  "temperature": 19.999886274693374,
+  "threshold": 0.49426321023421876,
+  "labels": [
+    "legit",
+    "scam"
+  ],
+  "input_names": [
+    "input_ids",
+    "attention_mask"
+  ],
+  "positive_index": 1,
+  "metrics_summary": {
+    "test_rows": 40,
+    "test_macro_f1": 0.3333333333333333,
+    "test_f1": 0.6666666666666666,
+    "test_precision": 0.5,
+    "test_recall": 1.0,
+    "test_roc_auc": 0.49625,
+    "test_pr_auc": 0.5394503154797272,
+    "test_macro_f1_en": 0.34615384615384615,
+    "test_macro_f1_ar": 0.32,
+    "baseline_test_macro_f1": 0.9245757385292269,
+    "onnx_int8_test_macro_f1": 0.3333333333333333,
+    "onnx_int8_decision_agreement": 1.0,
+    "onnx_int8_max_prob_diff": 4.464868864362259e-05,
+    "test_ece_calibrated": 0.005512734552528709,
+    "threshold_precision_0_95": null,
+    "latency_ms_p50": 0.30054150010982994,
+    "val_selection_score": 0.32
+  },
+  "output_name": "logits",
+  "pad_token_id": 1,
+  "onnx_opset": 17,
+  "quantization": "onnxruntime quantize_dynamic, int8 weights, per channel",
+  "created_at": "2026-11-10T05:17:31+04:00",
+  "sha256": {
+    "model.onnx": "e0327854f234317f4448b51a90a81a2c46faac0e3a04f9437a7260dc60649693",
+    "tokenizer.json": "7c53327e8a4678f35535c393e9407c543f5f864dea19444ed83afdcb4e0a049c"
+  }
+}

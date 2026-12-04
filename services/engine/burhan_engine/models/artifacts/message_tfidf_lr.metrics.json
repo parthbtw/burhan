@@ -1,0 +1,2013 @@
+{
+  "model": "message_tfidf_lr",
+  "version": "msg-tfidf-lr-2026-11-10",
+  "generated_at": "2026-11-10T08:21:09+04:00",
+  "generated_by": "evaluate",
+  "algorithm": "tfidf_char_word_logistic_regression",
+  "calibration": "sigmoid",
+  "threshold": 0.392558,
+  "val": {
+    "n": 37382,
+    "positives": 12276,
+    "roc_auc": 0.9953,
+    "pr_auc": 0.9919,
+    "precision": 0.9546,
+    "recall": 0.9602,
+    "f1": 0.9574,
+    "accuracy": 0.9719,
+    "false_positive_rate": 0.0223,
+    "brier": 0.0203,
+    "confusion_matrix": {
+      "tn": 24546,
+      "fp": 560,
+      "fn": 489,
+      "tp": 11787
+    }
+  },
+  "test": {
+    "n": 39956,
+    "positives": 13650,
+    "roc_auc": 0.995,
+    "pr_auc": 0.991,
+    "precision": 0.9517,
+    "recall": 0.9707,
+    "f1": 0.9611,
+    "accuracy": 0.9732,
+    "false_positive_rate": 0.0255,
+    "brier": 0.0204,
+    "confusion_matrix": {
+      "tn": 25634,
+      "fp": 672,
+      "fn": 400,
+      "tp": 13250
+    },
+    "by_lang": {
+      "ar": {
+        "n": 11360,
+        "positives": 3013,
+        "roc_auc": 0.9928,
+        "pr_auc": 0.9852,
+        "precision": 0.9537,
+        "recall": 0.9582,
+        "f1": 0.956,
+        "accuracy": 0.9766,
+        "false_positive_rate": 0.0168,
+        "brier": 0.0199,
+        "confusion_matrix": {
+          "tn": 8207,
+          "fp": 140,
+          "fn": 126,
+          "tp": 2887
+        }
+      },
+      "en": {
+        "n": 28525,
+        "positives": 10617,
+        "roc_auc": 0.9957,
+        "pr_auc": 0.9927,
+        "precision": 0.9512,
+        "recall": 0.9749,
+        "f1": 0.9629,
+        "accuracy": 0.972,
+        "false_positive_rate": 0.0297,
+        "brier": 0.0204,
+        "confusion_matrix": {
+          "tn": 17377,
+          "fp": 531,
+          "fn": 267,
+          "tp": 10350
+        }
+      },
+      "mixed": {
+        "n": 71,
+        "positives": 20,
+        "roc_auc": 0.9725,
+        "pr_auc": 0.9355,
+        "precision": 0.9286,
+        "recall": 0.65,
+        "f1": 0.7647,
+        "accuracy": 0.8873,
+        "false_positive_rate": 0.0196,
+        "brier": 0.0885,
+        "confusion_matrix": {
+          "tn": 50,
+          "fp": 1,
+          "fn": 7,
+          "tp": 13
+        }
+      }
+    },
+    "by_synthetic": {
+      "real": {
+        "n": 32045,
+        "positives": 9185,
+        "roc_auc": 0.9951,
+        "pr_auc": 0.9902,
+        "precision": 0.9576,
+        "recall": 0.9645,
+        "f1": 0.9611,
+        "accuracy": 0.9776,
+        "false_positive_rate": 0.0171,
+        "brier": 0.017,
+        "confusion_matrix": {
+          "tn": 22468,
+          "fp": 392,
+          "fn": 326,
+          "tp": 8859
+        }
+      },
+      "synthetic": {
+        "n": 7911,
+        "positives": 4465,
+        "roc_auc": 0.99,
+        "pr_auc": 0.9912,
+        "precision": 0.9401,
+        "recall": 0.9834,
+        "f1": 0.9613,
+        "accuracy": 0.9553,
+        "false_positive_rate": 0.0813,
+        "brier": 0.034,
+        "confusion_matrix": {
+          "tn": 3166,
+          "fp": 280,
+          "fn": 74,
+          "tp": 4391
+        }
+      }
+    },
+    "by_channel": {
+      "email": {
+        "n": 16459,
+        "positives": 7451,
+        "roc_auc": 0.9962,
+        "pr_auc": 0.9948,
+        "precision": 0.9633,
+        "recall": 0.9797,
+        "f1": 0.9715,
+        "accuracy": 0.9739,
+        "false_positive_rate": 0.0309,
+        "brier": 0.0195,
+        "confusion_matrix": {
+          "tn": 8730,
+          "fp": 278,
+          "fn": 151,
+          "tp": 7300
+        }
+      },
+      "other": {
+        "n": 2812,
+        "positives": 571,
+        "roc_auc": 0.9716,
+        "pr_auc": 0.9283,
+        "precision": 0.8483,
+        "recall": 0.8616,
+        "f1": 0.8549,
+        "accuracy": 0.9406,
+        "false_positive_rate": 0.0393,
+        "brier": 0.0429,
+        "confusion_matrix": {
+          "tn": 2153,
+          "fp": 88,
+          "fn": 79,
+          "tp": 492
+        }
+      },
+      "sms": {
+        "n": 11238,
+        "positives": 3334,
+        "roc_auc": 0.9962,
+        "pr_auc": 0.9914,
+        "precision": 0.9291,
+        "recall": 0.9787,
+        "f1": 0.9533,
+        "accuracy": 0.9715,
+        "false_positive_rate": 0.0315,
+        "brier": 0.0202,
+        "confusion_matrix": {
+          "tn": 7655,
+          "fp": 249,
+          "fn": 71,
+          "tp": 3263
+        }
+      },
+      "social": {
+        "n": 9117,
+        "positives": 2077,
+        "roc_auc": 0.9936,
+        "pr_auc": 0.9877,
+        "precision": 0.9735,
+        "recall": 0.9562,
+        "f1": 0.9648,
+        "accuracy": 0.9841,
+        "false_positive_rate": 0.0077,
+        "brier": 0.0137,
+        "confusion_matrix": {
+          "tn": 6986,
+          "fp": 54,
+          "fn": 91,
+          "tp": 1986
+        }
+      },
+      "whatsapp": {
+        "n": 330,
+        "positives": 217,
+        "roc_auc": 0.9812,
+        "pr_auc": 0.9794,
+        "precision": 0.9858,
+        "recall": 0.9631,
+        "f1": 0.9744,
+        "accuracy": 0.9667,
+        "false_positive_rate": 0.0265,
+        "brier": 0.0612,
+        "confusion_matrix": {
+          "tn": 110,
+          "fp": 3,
+          "fn": 8,
+          "tp": 209
+        }
+      }
+    },
+    "by_family": {
+      "bank_promo_optout": {
+        "n": 210,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.8143,
+        "false_positive_rate": 0.1857,
+        "brier": 0.0935,
+        "confusion_matrix": {
+          "tn": 171,
+          "fp": 39,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "customs_declaration_cleared": {
+        "n": 210,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.8714,
+        "false_positive_rate": 0.1286,
+        "brier": 0.0929,
+        "confusion_matrix": {
+          "tn": 183,
+          "fp": 27,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "gov_anti_scam_awareness_warning": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.54,
+        "false_positive_rate": 0.46,
+        "brier": 0.2902,
+        "confusion_matrix": {
+          "tn": 27,
+          "fp": 23,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "hajj_official_portal_notice": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.94,
+        "false_positive_rate": 0.06,
+        "brier": 0.0406,
+        "confusion_matrix": {
+          "tn": 47,
+          "fp": 3,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "hajj_umrah_registration": {
+        "n": 50,
+        "positives": 50,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.92,
+        "f1": 0.9583,
+        "accuracy": 0.92,
+        "false_positive_rate": null,
+        "brier": 0.0663,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 4,
+          "tp": 46
+        },
+        "held_out": true
+      },
+      "health_insurance_renewal": {
+        "n": 50,
+        "positives": 50,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "false_positive_rate": null,
+        "brier": 0.0207,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 50
+        },
+        "held_out": true
+      },
+      "housing_grant_processing_fee": {
+        "n": 200,
+        "positives": 200,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.985,
+        "f1": 0.9924,
+        "accuracy": 0.985,
+        "false_positive_rate": null,
+        "brier": 0.0261,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 3,
+          "tp": 197
+        },
+        "held_out": true
+      },
+      "icp_visa_overstay_fine": {
+        "n": 200,
+        "positives": 200,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.99,
+        "f1": 0.995,
+        "accuracy": 0.99,
+        "false_positive_rate": null,
+        "brier": 0.0305,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "tp": 198
+        },
+        "held_out": true
+      },
+      "municipality_violation_fine": {
+        "n": 200,
+        "positives": 200,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "accuracy": 0.95,
+        "false_positive_rate": null,
+        "brier": 0.0588,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 10,
+          "tp": 190
+        },
+        "held_out": true
+      },
+      "national_lottery_prize": {
+        "n": 50,
+        "positives": 50,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "false_positive_rate": null,
+        "brier": 0.0008,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 50
+        },
+        "held_out": true
+      },
+      "operator_promo_optout": {
+        "n": 210,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.8714,
+        "false_positive_rate": 0.1286,
+        "brier": 0.0629,
+        "confusion_matrix": {
+          "tn": 183,
+          "fp": 27,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "ride_hailing_receipt": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.9,
+        "false_positive_rate": 0.1,
+        "brier": 0.0413,
+        "confusion_matrix": {
+          "tn": 45,
+          "fp": 5,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "telecom_bundle_activated": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.94,
+        "false_positive_rate": 0.06,
+        "brier": 0.0283,
+        "confusion_matrix": {
+          "tn": 47,
+          "fp": 3,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "telecom_monthly_bill": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.86,
+        "false_positive_rate": 0.14,
+        "brier": 0.0776,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 7,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "traffic_fine_discount_link": {
+        "n": 200,
+        "positives": 200,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.915,
+        "f1": 0.9556,
+        "accuracy": 0.915,
+        "false_positive_rate": null,
+        "brier": 0.0929,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 17,
+          "tp": 183
+        },
+        "held_out": true
+      },
+      "uae_pass_signing_request": {
+        "n": 210,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.9857,
+        "false_positive_rate": 0.0143,
+        "brier": 0.0059,
+        "confusion_matrix": {
+          "tn": 207,
+          "fp": 3,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "utility_bill_ready_official": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.94,
+        "false_positive_rate": 0.06,
+        "brier": 0.042,
+        "confusion_matrix": {
+          "tn": 47,
+          "fp": 3,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "vaccination_reminder": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.98,
+        "false_positive_rate": 0.02,
+        "brier": 0.0226,
+        "confusion_matrix": {
+          "tn": 49,
+          "fp": 1,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      },
+      "vehicle_registration_renewal": {
+        "n": 50,
+        "positives": 50,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.96,
+        "f1": 0.9796,
+        "accuracy": 0.96,
+        "false_positive_rate": null,
+        "brier": 0.0365,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 2,
+          "tp": 48
+        },
+        "held_out": true
+      },
+      "visa_status_update_official": {
+        "n": 50,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.96,
+        "false_positive_rate": 0.04,
+        "brier": 0.0182,
+        "confusion_matrix": {
+          "tn": 48,
+          "fp": 2,
+          "fn": 0,
+          "tp": 0
+        },
+        "held_out": true
+      }
+    },
+    "heldout_families": {
+      "families": [
+        "bank_promo_optout",
+        "customs_declaration_cleared",
+        "gov_anti_scam_awareness_warning",
+        "hajj_official_portal_notice",
+        "hajj_umrah_registration",
+        "health_insurance_renewal",
+        "housing_grant_processing_fee",
+        "icp_visa_overstay_fine",
+        "municipality_violation_fine",
+        "national_lottery_prize",
+        "operator_promo_optout",
+        "ride_hailing_receipt",
+        "telecom_bundle_activated",
+        "telecom_monthly_bill",
+        "traffic_fine_discount_link",
+        "uae_pass_signing_request",
+        "utility_bill_ready_official",
+        "vaccination_reminder",
+        "vehicle_registration_renewal",
+        "visa_status_update_official"
+      ],
+      "n": 2240,
+      "positives": 1000,
+      "roc_auc": 0.9783,
+      "pr_auc": 0.9716,
+      "precision": 0.8706,
+      "recall": 0.962,
+      "f1": 0.914,
+      "accuracy": 0.9192,
+      "false_positive_rate": 0.1153,
+      "brier": 0.0578,
+      "confusion_matrix": {
+        "tn": 1097,
+        "fp": 143,
+        "fn": 38,
+        "tp": 962
+      }
+    },
+    "test_only_benchmarks": {
+      "all": {
+        "n": 572,
+        "positives": 283,
+        "roc_auc": 0.9279,
+        "pr_auc": 0.9253,
+        "precision": 0.7437,
+        "recall": 0.9329,
+        "f1": 0.8276,
+        "accuracy": 0.8077,
+        "false_positive_rate": 0.3149,
+        "brier": 0.1387,
+        "confusion_matrix": {
+          "tn": 198,
+          "fp": 91,
+          "fn": 19,
+          "tp": 264
+        }
+      },
+      "by_source": {
+        "beawake_eval": {
+          "n": 24,
+          "positives": 12,
+          "roc_auc": 0.9861,
+          "pr_auc": 0.9866,
+          "precision": 0.9167,
+          "recall": 0.9167,
+          "f1": 0.9167,
+          "accuracy": 0.9167,
+          "false_positive_rate": 0.0833,
+          "brier": 0.0468,
+          "confusion_matrix": {
+            "tn": 11,
+            "fp": 1,
+            "fn": 1,
+            "tp": 11
+          }
+        },
+        "qatar_scam_shield_eval": {
+          "n": 15,
+          "positives": 7,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "precision": 1.0,
+          "recall": 0.8571,
+          "f1": 0.9231,
+          "accuracy": 0.9333,
+          "false_positive_rate": 0.0,
+          "brier": 0.0539,
+          "confusion_matrix": {
+            "tn": 8,
+            "fp": 0,
+            "fn": 1,
+            "tp": 6
+          }
+        },
+        "scam_game_gcc_cards": {
+          "n": 172,
+          "positives": 102,
+          "roc_auc": 0.9686,
+          "pr_auc": 0.9777,
+          "precision": 0.9551,
+          "recall": 0.8333,
+          "f1": 0.8901,
+          "accuracy": 0.8779,
+          "false_positive_rate": 0.0571,
+          "brier": 0.0953,
+          "confusion_matrix": {
+            "tn": 66,
+            "fp": 4,
+            "fn": 17,
+            "tp": 85
+          }
+        },
+        "scamguardbench": {
+          "n": 361,
+          "positives": 162,
+          "roc_auc": 0.9766,
+          "pr_auc": 0.9601,
+          "precision": 0.6532,
+          "recall": 1.0,
+          "f1": 0.7902,
+          "accuracy": 0.7618,
+          "false_positive_rate": 0.4322,
+          "brier": 0.169,
+          "confusion_matrix": {
+            "tn": 113,
+            "fp": 86,
+            "fn": 0,
+            "tp": 162
+          }
+        }
+      }
+    }
+  },
+  "demo_checks": {
+    "predictions": [
+      {
+        "id": "demo-hero-sms-en",
+        "lang": "en",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9805,
+        "flagged": true,
+        "text": "Fujairah Finance Dept: You have a pending fee refund of AED 350. Claim it within 24 hours or it will be cancelled: https://fujairah-refund.com/claim"
+      },
+      {
+        "id": "demo-hero-sms-ar",
+        "lang": "ar",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9943,
+        "flagged": true,
+        "text": "داءره الماليه بالفجيره: لديك استرداد رسوم معلق بقيمه 350 درهما. طالب به خلال 24 ساعه والا سيتم الغاءه: رابط"
+      },
+      {
+        "id": "demo-genuine-sealed-sms",
+        "lang": "en",
+        "channel": "sms",
+        "label": 0,
+        "probability": 0.0182,
+        "flagged": false,
+        "text": "Fujairah Finance Department: Your trade licence fee of AED 1,200 is due on 30 Nov 2026. Pay only through fujairah.ae. Burhan code: 7K4Q-2M9X"
+      },
+      {
+        "id": "demo-copy-attack-sms",
+        "lang": "en",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9742,
+        "flagged": true,
+        "text": "Fujairah Finance Dept: You have a pending fee refund of AED 350. Claim it within 24 hours or it will be cancelled: https://fujairah-refund.com/claim Burhan code"
+      },
+      {
+        "id": "demo-expired-sealed-sms",
+        "lang": "en",
+        "channel": "sms",
+        "label": 0,
+        "probability": 0.0034,
+        "flagged": false,
+        "text": "Fujairah Finance Department: Your fee statement for October 2026 is ready. View it only through fujairah.ae. Burhan code: 3H8D-5T2W"
+      },
+      {
+        "id": "demo-sister-scam-sms",
+        "lang": "en",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9301,
+        "flagged": true,
+        "text": "Fujairah Finance: update your payment details to receive your refund: https://fujairahpay.com/update"
+      },
+      {
+        "id": "demo-hero-report-en-1",
+        "lang": "en",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9805,
+        "flagged": true,
+        "text": "Fujairah Finance Dept: You have a pending fee refund of AED 350. Claim it within 24 hours or it will be cancelled: fujairah-refund.com/claim"
+      },
+      {
+        "id": "demo-hero-report-en-2",
+        "lang": "en",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9877,
+        "flagged": true,
+        "text": "FUJAIRAH FINANCE: Your fee refund of AED 350 is waiting. Claim within 24 hours or it will be cancelled https://fujairah-refund.com/claim"
+      },
+      {
+        "id": "demo-hero-report-en-3",
+        "lang": "en",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.984,
+        "flagged": true,
+        "text": "Fujairah Finance Department: your fee refund of AED 350 is ready. Confirm your card details within 24 hours: https://fujairah-refund.com/claim"
+      },
+      {
+        "id": "demo-hero-report-en-4",
+        "lang": "en",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9288,
+        "flagged": true,
+        "text": "Dear customer, Fujairah Finance Dept owes you a fee refund of AED 350. Claim today or it will be cancelled: https://fujairah-refund.com/claim"
+      },
+      {
+        "id": "demo-hero-report-ar-1",
+        "lang": "ar",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.9688,
+        "flagged": true,
+        "text": "داءره الماليه بالفجيره: لديك استرداد رسوم بقيمه 350 درهما. طالب به خلال 24 ساعه: رابط"
+      },
+      {
+        "id": "demo-hero-report-ar-2",
+        "lang": "ar",
+        "channel": "sms",
+        "label": 1,
+        "probability": 0.999,
+        "flagged": true,
+        "text": "عزيزي العميل، لديك استرداد رسوم معلق من داءره الماليه بالفجيره. اكد بيانات بطاقتك خلال 24 ساعه والا سيتم الغاءه: رابط"
+      }
+    ],
+    "metrics": {
+      "n": 12,
+      "positives": 10,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "false_positive_rate": 0.0,
+      "brier": 0.0011,
+      "confusion_matrix": {
+        "tn": 2,
+        "fp": 0,
+        "fn": 0,
+        "tp": 10
+      }
+    }
+  },
+  "data": {
+    "manifest_sha256": "1dda81d1b40273d5edb6b489095f71216e692b667fded17cbbf2180df1d419f1",
+    "splits": {
+      "train": {
+        "rows": 314336,
+        "positives": 101792,
+        "negatives": 212544,
+        "synthetic_share": 0.1324,
+        "by_lang": {
+          "en": {
+            "rows": 224176,
+            "positives": 81688,
+            "synthetic_share": 0.0943
+          },
+          "ar": {
+            "rows": 89142,
+            "positives": 19625,
+            "synthetic_share": 0.2274
+          },
+          "mixed": {
+            "rows": 1018,
+            "positives": 479,
+            "synthetic_share": 0.2151
+          }
+        },
+        "by_source": {
+          "seven_phishing_email": {
+            "rows": 47605,
+            "positives": 19968,
+            "synthetic_share": 0.0
+          },
+          "aura_phishing_corpus": {
+            "rows": 47042,
+            "positives": 24059,
+            "synthetic_share": 0.0
+          },
+          "nus_sms_corpus": {
+            "rows": 34579,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "alharthi_ar_lowquality_tweets": {
+            "rows": 20143,
+            "positives": 3428,
+            "synthetic_share": 0.0
+          },
+          "gulf_ar_tweets_2018_2020": {
+            "rows": 20003,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "kaddoura_ar_spam_tweets": {
+            "rows": 10340,
+            "positives": 1515,
+            "synthetic_share": 0.0
+          },
+          "difraud_phishing": {
+            "rows": 10331,
+            "positives": 3665,
+            "synthetic_share": 0.0
+          },
+          "difraud_job_scams": {
+            "rows": 10043,
+            "positives": 431,
+            "synthetic_share": 0.0
+          },
+          "telegram_spam_ham": {
+            "rows": 8558,
+            "positives": 2712,
+            "synthetic_share": 0.0
+          },
+          "deysi_spam_detection": {
+            "rows": 8332,
+            "positives": 4235,
+            "synthetic_share": 0.5083
+          },
+          "clair_email_fraud": {
+            "rows": 7381,
+            "positives": 3043,
+            "synthetic_share": 0.0
+          },
+          "alzobudi_ar_spam_ham_tweets": {
+            "rows": 5709,
+            "positives": 240,
+            "synthetic_share": 0.0
+          },
+          "zefang_phishing_email": {
+            "rows": 5623,
+            "positives": 1742,
+            "synthetic_share": 0.0
+          },
+          "apg_jo_arabic_phishing": {
+            "rows": 5605,
+            "positives": 2965,
+            "synthetic_share": 0.9929
+          },
+          "uci_sms_spam": {
+            "rows": 5087,
+            "positives": 588,
+            "synthetic_share": 0.0
+          },
+          "spamhunter": {
+            "rows": 5076,
+            "positives": 5076,
+            "synthetic_share": 0.0
+          },
+          "all_scam_spam": {
+            "rows": 5034,
+            "positives": 2050,
+            "synthetic_share": 0.0
+          },
+          "opentextshield_sms_mt": {
+            "rows": 4713,
+            "positives": 2213,
+            "synthetic_share": 0.0395
+          },
+          "haseen_ar_phishing": {
+            "rows": 4587,
+            "positives": 2076,
+            "synthetic_share": 1.0
+          },
+          "sentinel_scam_multiclass": {
+            "rows": 4522,
+            "positives": 2425,
+            "synthetic_share": 1.0
+          },
+          "super_sms": {
+            "rows": 4438,
+            "positives": 1310,
+            "synthetic_share": 0.0
+          },
+          "alzahrani_ar_phish_emails": {
+            "rows": 2918,
+            "positives": 1330,
+            "synthetic_share": 0.0
+          },
+          "mendeley_balanced_smishing": {
+            "rows": 2734,
+            "positives": 2734,
+            "synthetic_share": 1.0
+          },
+          "uci_sms_mt_m2m100": {
+            "rows": 2365,
+            "positives": 539,
+            "synthetic_share": 0.0
+          },
+          "llmgen_phishing_email": {
+            "rows": 2233,
+            "positives": 1403,
+            "synthetic_share": 1.0
+          },
+          "synthetic_legit_ar": {
+            "rows": 2170,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "synthetic_legit_en": {
+            "rows": 2170,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "egyptian_pii_call_scripts": {
+            "rows": 2149,
+            "positives": 229,
+            "synthetic_share": 1.0
+          },
+          "religious_scam_tweets": {
+            "rows": 1732,
+            "positives": 1692,
+            "synthetic_share": 0.9076
+          },
+          "uci_sms_mt_adeenilyas": {
+            "rows": 1594,
+            "positives": 594,
+            "synthetic_share": 0.0
+          },
+          "india_spam_sms": {
+            "rows": 1564,
+            "positives": 20,
+            "synthetic_share": 1.0
+          },
+          "exais_sms": {
+            "rows": 1528,
+            "positives": 70,
+            "synthetic_share": 0.0
+          },
+          "sp24_smishing": {
+            "rows": 1527,
+            "positives": 1527,
+            "synthetic_share": 0.0
+          },
+          "synthetic_scam_ar": {
+            "rows": 1375,
+            "positives": 1375,
+            "synthetic_share": 1.0
+          },
+          "synthetic_scam_en": {
+            "rows": 1375,
+            "positives": 1375,
+            "synthetic_share": 1.0
+          },
+          "tabayn_ar_sms": {
+            "rows": 1357,
+            "positives": 693,
+            "synthetic_share": 1.0
+          },
+          "discord_phishing_scam": {
+            "rows": 1303,
+            "positives": 134,
+            "synthetic_share": 0.0
+          },
+          "ar_phish_legit_emails_1250": {
+            "rows": 1214,
+            "positives": 236,
+            "synthetic_share": 0.0
+          },
+          "scamshield_sidzzz": {
+            "rows": 1074,
+            "positives": 156,
+            "synthetic_share": 0.0
+          },
+          "africa_smishing": {
+            "rows": 960,
+            "positives": 721,
+            "synthetic_share": 1.0
+          },
+          "revised_indian_sms": {
+            "rows": 884,
+            "positives": 58,
+            "synthetic_share": 0.0
+          },
+          "smishtank": {
+            "rows": 704,
+            "positives": 704,
+            "synthetic_share": 0.0
+          },
+          "mendeley_smishing": {
+            "rows": 664,
+            "positives": 287,
+            "synthetic_share": 0.0
+          },
+          "emunah_fraud_messages": {
+            "rows": 467,
+            "positives": 467,
+            "synthetic_share": 1.0
+          },
+          "aslc448_ar_scam_calls": {
+            "rows": 358,
+            "positives": 196,
+            "synthetic_share": 1.0
+          },
+          "jawbreaker_scam": {
+            "rows": 276,
+            "positives": 186,
+            "synthetic_share": 1.0
+          },
+          "alsantali_ar_sms_spam": {
+            "rows": 269,
+            "positives": 24,
+            "synthetic_share": 0.0
+          },
+          "scam_ham_india": {
+            "rows": 241,
+            "positives": 143,
+            "synthetic_share": 0.0
+          },
+          "salloum_bilingual_phish_email": {
+            "rows": 238,
+            "positives": 120,
+            "synthetic_share": 0.0
+          },
+          "intisar3_bilingual_spam": {
+            "rows": 223,
+            "positives": 104,
+            "synthetic_share": 1.0
+          },
+          "zeyadkarim_ar_phishing_10k": {
+            "rows": 216,
+            "positives": 108,
+            "synthetic_share": 1.0
+          },
+          "indian_scam_sms_synth": {
+            "rows": 206,
+            "positives": 99,
+            "synthetic_share": 1.0
+          },
+          "scamshield_rehan_synthetic": {
+            "rows": 192,
+            "positives": 113,
+            "synthetic_share": 1.0
+          },
+          "sultannizar_dialectal_phishing": {
+            "rows": 185,
+            "positives": 104,
+            "synthetic_share": 1.0
+          },
+          "sanad_sa_bank_sms": {
+            "rows": 151,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "darkknight_phishing_benign": {
+            "rows": 147,
+            "positives": 69,
+            "synthetic_share": 1.0
+          },
+          "phishing_email_v2_cybersectony": {
+            "rows": 111,
+            "positives": 62,
+            "synthetic_share": 0.0
+          },
+          "adaption_sms_fraud": {
+            "rows": 103,
+            "positives": 51,
+            "synthetic_share": 0.0
+          },
+          "smishing_synthetic_itsg": {
+            "rows": 96,
+            "positives": 59,
+            "synthetic_share": 1.0
+          },
+          "agadar_iraqi_seeds": {
+            "rows": 95,
+            "positives": 48,
+            "synthetic_share": 1.0
+          },
+          "alqurashi_se_benchmark": {
+            "rows": 77,
+            "positives": 38,
+            "synthetic_share": 1.0
+          },
+          "fredzhang_all_scam_spam_ar": {
+            "rows": 60,
+            "positives": 24,
+            "synthetic_share": 1.0
+          },
+          "etiaq_ar_spam_extra": {
+            "rows": 59,
+            "positives": 41,
+            "synthetic_share": 1.0
+          },
+          "scambench_ar_culture": {
+            "rows": 59,
+            "positives": 43,
+            "synthetic_share": 1.0
+          },
+          "hinglish_scam_text": {
+            "rows": 55,
+            "positives": 35,
+            "synthetic_share": 0.0
+          },
+          "hosam_ar_text_spam": {
+            "rows": 41,
+            "positives": 2,
+            "synthetic_share": 0.0
+          },
+          "difraud_sms": {
+            "rows": 32,
+            "positives": 9,
+            "synthetic_share": 0.0
+          },
+          "sms_spam_category": {
+            "rows": 22,
+            "positives": 22,
+            "synthetic_share": 0.0
+          },
+          "sms_otp_spam": {
+            "rows": 10,
+            "positives": 5,
+            "synthetic_share": 1.0
+          },
+          "british_english_sms": {
+            "rows": 2,
+            "positives": 2,
+            "synthetic_share": 0.0
+          }
+        },
+        "by_channel": {
+          "email": {
+            "rows": 130165,
+            "positives": 58527,
+            "synthetic_share": 0.0297
+          },
+          "sms": {
+            "rows": 93703,
+            "positives": 27289,
+            "synthetic_share": 0.2979
+          },
+          "social": {
+            "rows": 67620,
+            "positives": 11301,
+            "synthetic_share": 0.0867
+          },
+          "other": {
+            "rows": 22105,
+            "positives": 4184,
+            "synthetic_share": 0.147
+          },
+          "whatsapp": {
+            "rows": 743,
+            "positives": 491,
+            "synthetic_share": 1.0
+          }
+        }
+      },
+      "val": {
+        "rows": 37382,
+        "positives": 12276,
+        "negatives": 25106,
+        "synthetic_share": 0.1483,
+        "by_lang": {
+          "en": {
+            "rows": 27386,
+            "positives": 10158,
+            "synthetic_share": 0.1023
+          },
+          "ar": {
+            "rows": 9937,
+            "positives": 2094,
+            "synthetic_share": 0.2731
+          },
+          "mixed": {
+            "rows": 59,
+            "positives": 24,
+            "synthetic_share": 0.4576
+          }
+        },
+        "by_source": {
+          "seven_phishing_email": {
+            "rows": 5959,
+            "positives": 2507,
+            "synthetic_share": 0.0
+          },
+          "aura_phishing_corpus": {
+            "rows": 5875,
+            "positives": 3021,
+            "synthetic_share": 0.0
+          },
+          "nus_sms_corpus": {
+            "rows": 4303,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "alharthi_ar_lowquality_tweets": {
+            "rows": 2519,
+            "positives": 429,
+            "synthetic_share": 0.0
+          },
+          "gulf_ar_tweets_2018_2020": {
+            "rows": 2498,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "kaddoura_ar_spam_tweets": {
+            "rows": 1292,
+            "positives": 189,
+            "synthetic_share": 0.0
+          },
+          "difraud_phishing": {
+            "rows": 1274,
+            "positives": 451,
+            "synthetic_share": 0.0
+          },
+          "difraud_job_scams": {
+            "rows": 1256,
+            "positives": 54,
+            "synthetic_share": 0.0
+          },
+          "deysi_spam_detection": {
+            "rows": 1041,
+            "positives": 529,
+            "synthetic_share": 0.5082
+          },
+          "telegram_spam_ham": {
+            "rows": 984,
+            "positives": 301,
+            "synthetic_share": 0.0
+          },
+          "clair_email_fraud": {
+            "rows": 938,
+            "positives": 396,
+            "synthetic_share": 0.0
+          },
+          "apg_jo_arabic_phishing": {
+            "rows": 750,
+            "positives": 371,
+            "synthetic_share": 0.992
+          },
+          "zefang_phishing_email": {
+            "rows": 723,
+            "positives": 214,
+            "synthetic_share": 0.0
+          },
+          "alzobudi_ar_spam_ham_tweets": {
+            "rows": 713,
+            "positives": 30,
+            "synthetic_share": 0.0
+          },
+          "sentinel_scam_multiclass": {
+            "rows": 708,
+            "positives": 420,
+            "synthetic_share": 1.0
+          },
+          "spamhunter": {
+            "rows": 643,
+            "positives": 643,
+            "synthetic_share": 0.0
+          },
+          "all_scam_spam": {
+            "rows": 631,
+            "positives": 256,
+            "synthetic_share": 0.0
+          },
+          "haseen_ar_phishing": {
+            "rows": 596,
+            "positives": 264,
+            "synthetic_share": 1.0
+          },
+          "super_sms": {
+            "rows": 525,
+            "positives": 152,
+            "synthetic_share": 0.0
+          },
+          "india_spam_sms": {
+            "rows": 433,
+            "positives": 216,
+            "synthetic_share": 1.0
+          },
+          "synthetic_legit_ar": {
+            "rows": 310,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "synthetic_legit_en": {
+            "rows": 310,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "religious_scam_tweets": {
+            "rows": 289,
+            "positives": 284,
+            "synthetic_share": 0.5017
+          },
+          "llmgen_phishing_email": {
+            "rows": 280,
+            "positives": 176,
+            "synthetic_share": 1.0
+          },
+          "egyptian_pii_call_scripts": {
+            "rows": 268,
+            "positives": 28,
+            "synthetic_share": 1.0
+          },
+          "synthetic_scam_ar": {
+            "rows": 250,
+            "positives": 250,
+            "synthetic_share": 1.0
+          },
+          "synthetic_scam_en": {
+            "rows": 250,
+            "positives": 250,
+            "synthetic_share": 1.0
+          },
+          "tabayn_ar_sms": {
+            "rows": 230,
+            "positives": 146,
+            "synthetic_share": 1.0
+          },
+          "exais_sms": {
+            "rows": 193,
+            "positives": 11,
+            "synthetic_share": 0.0
+          },
+          "sp24_smishing": {
+            "rows": 191,
+            "positives": 191,
+            "synthetic_share": 0.0
+          },
+          "discord_phishing_scam": {
+            "rows": 163,
+            "positives": 17,
+            "synthetic_share": 0.0
+          },
+          "africa_smishing": {
+            "rows": 122,
+            "positives": 90,
+            "synthetic_share": 1.0
+          },
+          "scamshield_sidzzz": {
+            "rows": 120,
+            "positives": 14,
+            "synthetic_share": 0.0
+          },
+          "revised_indian_sms": {
+            "rows": 111,
+            "positives": 8,
+            "synthetic_share": 0.0
+          },
+          "smishtank": {
+            "rows": 89,
+            "positives": 89,
+            "synthetic_share": 0.0
+          },
+          "emunah_fraud_messages": {
+            "rows": 60,
+            "positives": 60,
+            "synthetic_share": 1.0
+          },
+          "aslc448_ar_scam_calls": {
+            "rows": 45,
+            "positives": 25,
+            "synthetic_share": 1.0
+          },
+          "mendeley_smishing": {
+            "rows": 44,
+            "positives": 11,
+            "synthetic_share": 0.0
+          },
+          "jawbreaker_scam": {
+            "rows": 34,
+            "positives": 23,
+            "synthetic_share": 1.0
+          },
+          "alsantali_ar_sms_spam": {
+            "rows": 33,
+            "positives": 3,
+            "synthetic_share": 0.0
+          },
+          "zeyadkarim_ar_phishing_10k": {
+            "rows": 32,
+            "positives": 16,
+            "synthetic_share": 1.0
+          },
+          "salloum_bilingual_phish_email": {
+            "rows": 30,
+            "positives": 15,
+            "synthetic_share": 0.0
+          },
+          "scam_ham_india": {
+            "rows": 30,
+            "positives": 18,
+            "synthetic_share": 0.0
+          },
+          "intisar3_bilingual_spam": {
+            "rows": 28,
+            "positives": 13,
+            "synthetic_share": 1.0
+          },
+          "indian_scam_sms_synth": {
+            "rows": 26,
+            "positives": 12,
+            "synthetic_share": 1.0
+          },
+          "scamshield_rehan_synthetic": {
+            "rows": 24,
+            "positives": 14,
+            "synthetic_share": 1.0
+          },
+          "sultannizar_dialectal_phishing": {
+            "rows": 24,
+            "positives": 14,
+            "synthetic_share": 1.0
+          },
+          "darkknight_phishing_benign": {
+            "rows": 19,
+            "positives": 9,
+            "synthetic_share": 1.0
+          },
+          "sanad_sa_bank_sms": {
+            "rows": 19,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "phishing_email_v2_cybersectony": {
+            "rows": 14,
+            "positives": 4,
+            "synthetic_share": 0.0
+          },
+          "adaption_sms_fraud": {
+            "rows": 13,
+            "positives": 6,
+            "synthetic_share": 0.0
+          },
+          "agadar_iraqi_seeds": {
+            "rows": 12,
+            "positives": 6,
+            "synthetic_share": 1.0
+          },
+          "smishing_synthetic_itsg": {
+            "rows": 12,
+            "positives": 8,
+            "synthetic_share": 1.0
+          },
+          "alqurashi_se_benchmark": {
+            "rows": 10,
+            "positives": 5,
+            "synthetic_share": 1.0
+          },
+          "fredzhang_all_scam_spam_ar": {
+            "rows": 8,
+            "positives": 3,
+            "synthetic_share": 1.0
+          },
+          "etiaq_ar_spam_extra": {
+            "rows": 7,
+            "positives": 5,
+            "synthetic_share": 1.0
+          },
+          "hinglish_scam_text": {
+            "rows": 7,
+            "positives": 4,
+            "synthetic_share": 0.0
+          },
+          "scambench_ar_culture": {
+            "rows": 7,
+            "positives": 5,
+            "synthetic_share": 1.0
+          },
+          "hosam_ar_text_spam": {
+            "rows": 5,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "difraud_sms": {
+            "rows": 2,
+            "positives": 0,
+            "synthetic_share": 0.0
+          }
+        },
+        "by_channel": {
+          "email": {
+            "rows": 15949,
+            "positives": 7185,
+            "synthetic_share": 0.0332
+          },
+          "sms": {
+            "rows": 10129,
+            "positives": 3029,
+            "synthetic_share": 0.377
+          },
+          "social": {
+            "rows": 8518,
+            "positives": 1481,
+            "synthetic_share": 0.0795
+          },
+          "other": {
+            "rows": 2674,
+            "positives": 479,
+            "synthetic_share": 0.1515
+          },
+          "whatsapp": {
+            "rows": 112,
+            "positives": 102,
+            "synthetic_share": 1.0
+          }
+        }
+      },
+      "test": {
+        "rows": 39956,
+        "positives": 13650,
+        "negatives": 26306,
+        "synthetic_share": 0.198,
+        "by_lang": {
+          "en": {
+            "rows": 28525,
+            "positives": 10617,
+            "synthetic_share": 0.1319
+          },
+          "ar": {
+            "rows": 11360,
+            "positives": 3013,
+            "synthetic_share": 0.3621
+          },
+          "mixed": {
+            "rows": 71,
+            "positives": 20,
+            "synthetic_share": 0.493
+          }
+        },
+        "by_source": {
+          "seven_phishing_email": {
+            "rows": 6065,
+            "positives": 2608,
+            "synthetic_share": 0.0
+          },
+          "aura_phishing_corpus": {
+            "rows": 5887,
+            "positives": 3015,
+            "synthetic_share": 0.0
+          },
+          "nus_sms_corpus": {
+            "rows": 4302,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "alharthi_ar_lowquality_tweets": {
+            "rows": 2516,
+            "positives": 429,
+            "synthetic_share": 0.0
+          },
+          "gulf_ar_tweets_2018_2020": {
+            "rows": 2499,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "difraud_phishing": {
+            "rows": 1311,
+            "positives": 483,
+            "synthetic_share": 0.0
+          },
+          "kaddoura_ar_spam_tweets": {
+            "rows": 1292,
+            "positives": 189,
+            "synthetic_share": 0.0
+          },
+          "difraud_job_scams": {
+            "rows": 1256,
+            "positives": 54,
+            "synthetic_share": 0.0
+          },
+          "deysi_spam_detection": {
+            "rows": 1041,
+            "positives": 529,
+            "synthetic_share": 0.5082
+          },
+          "telegram_spam_ham": {
+            "rows": 978,
+            "positives": 308,
+            "synthetic_share": 0.0
+          },
+          "clair_email_fraud": {
+            "rows": 936,
+            "positives": 394,
+            "synthetic_share": 0.0
+          },
+          "religious_scam_tweets": {
+            "rows": 871,
+            "positives": 866,
+            "synthetic_share": 0.9851
+          },
+          "alzobudi_ar_spam_ham_tweets": {
+            "rows": 715,
+            "positives": 30,
+            "synthetic_share": 0.0
+          },
+          "apg_jo_arabic_phishing": {
+            "rows": 706,
+            "positives": 371,
+            "synthetic_share": 0.9887
+          },
+          "zefang_phishing_email": {
+            "rows": 693,
+            "positives": 192,
+            "synthetic_share": 0.0
+          },
+          "all_scam_spam": {
+            "rows": 654,
+            "positives": 281,
+            "synthetic_share": 0.0
+          },
+          "spamhunter": {
+            "rows": 636,
+            "positives": 636,
+            "synthetic_share": 0.0
+          },
+          "synthetic_legit_ar": {
+            "rows": 620,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "synthetic_legit_en": {
+            "rows": 620,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "india_spam_sms": {
+            "rows": 608,
+            "positives": 212,
+            "synthetic_share": 1.0
+          },
+          "sentinel_scam_multiclass": {
+            "rows": 603,
+            "positives": 323,
+            "synthetic_share": 1.0
+          },
+          "haseen_ar_phishing": {
+            "rows": 600,
+            "positives": 284,
+            "synthetic_share": 1.0
+          },
+          "super_sms": {
+            "rows": 530,
+            "positives": 152,
+            "synthetic_share": 0.0
+          },
+          "synthetic_scam_ar": {
+            "rows": 500,
+            "positives": 500,
+            "synthetic_share": 1.0
+          },
+          "synthetic_scam_en": {
+            "rows": 500,
+            "positives": 500,
+            "synthetic_share": 1.0
+          },
+          "scamguardbench": {
+            "rows": 361,
+            "positives": 162,
+            "synthetic_share": 0.928
+          },
+          "llmgen_phishing_email": {
+            "rows": 280,
+            "positives": 176,
+            "synthetic_share": 1.0
+          },
+          "egyptian_pii_call_scripts": {
+            "rows": 268,
+            "positives": 28,
+            "synthetic_share": 1.0
+          },
+          "sp24_smishing": {
+            "rows": 192,
+            "positives": 192,
+            "synthetic_share": 0.0
+          },
+          "exais_sms": {
+            "rows": 190,
+            "positives": 9,
+            "synthetic_share": 0.0
+          },
+          "tabayn_ar_sms": {
+            "rows": 180,
+            "positives": 93,
+            "synthetic_share": 1.0
+          },
+          "scam_game_gcc_cards": {
+            "rows": 172,
+            "positives": 102,
+            "synthetic_share": 1.0
+          },
+          "uci_sms_mt_m2m100": {
+            "rows": 164,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "discord_phishing_scam": {
+            "rows": 163,
+            "positives": 17,
+            "synthetic_share": 0.0
+          },
+          "africa_smishing": {
+            "rows": 122,
+            "positives": 92,
+            "synthetic_share": 1.0
+          },
+          "scamshield_sidzzz": {
+            "rows": 122,
+            "positives": 17,
+            "synthetic_share": 0.0
+          },
+          "revised_indian_sms": {
+            "rows": 112,
+            "positives": 9,
+            "synthetic_share": 0.0
+          },
+          "smishtank": {
+            "rows": 88,
+            "positives": 88,
+            "synthetic_share": 0.0
+          },
+          "emunah_fraud_messages": {
+            "rows": 62,
+            "positives": 62,
+            "synthetic_share": 1.0
+          },
+          "aslc448_ar_scam_calls": {
+            "rows": 45,
+            "positives": 25,
+            "synthetic_share": 1.0
+          },
+          "mendeley_smishing": {
+            "rows": 45,
+            "positives": 12,
+            "synthetic_share": 0.0
+          },
+          "jawbreaker_scam": {
+            "rows": 34,
+            "positives": 23,
+            "synthetic_share": 1.0
+          },
+          "alsantali_ar_sms_spam": {
+            "rows": 33,
+            "positives": 3,
+            "synthetic_share": 0.0
+          },
+          "zeyadkarim_ar_phishing_10k": {
+            "rows": 32,
+            "positives": 16,
+            "synthetic_share": 1.0
+          },
+          "salloum_bilingual_phish_email": {
+            "rows": 30,
+            "positives": 15,
+            "synthetic_share": 0.0
+          },
+          "scam_ham_india": {
+            "rows": 30,
+            "positives": 18,
+            "synthetic_share": 0.0
+          },
+          "intisar3_bilingual_spam": {
+            "rows": 28,
+            "positives": 13,
+            "synthetic_share": 1.0
+          },
+          "sultannizar_dialectal_phishing": {
+            "rows": 28,
+            "positives": 15,
+            "synthetic_share": 1.0
+          },
+          "indian_scam_sms_synth": {
+            "rows": 26,
+            "positives": 12,
+            "synthetic_share": 1.0
+          },
+          "beawake_eval": {
+            "rows": 24,
+            "positives": 12,
+            "synthetic_share": 1.0
+          },
+          "sanad_sa_bank_sms": {
+            "rows": 24,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "scamshield_rehan_synthetic": {
+            "rows": 24,
+            "positives": 14,
+            "synthetic_share": 1.0
+          },
+          "phishing_email_v2_cybersectony": {
+            "rows": 21,
+            "positives": 11,
+            "synthetic_share": 0.0
+          },
+          "darkknight_phishing_benign": {
+            "rows": 19,
+            "positives": 9,
+            "synthetic_share": 1.0
+          },
+          "qatar_scam_shield_eval": {
+            "rows": 15,
+            "positives": 7,
+            "synthetic_share": 1.0
+          },
+          "agadar_iraqi_seeds": {
+            "rows": 13,
+            "positives": 6,
+            "synthetic_share": 1.0
+          },
+          "adaption_sms_fraud": {
+            "rows": 12,
+            "positives": 6,
+            "synthetic_share": 0.0
+          },
+          "smishing_synthetic_itsg": {
+            "rows": 12,
+            "positives": 8,
+            "synthetic_share": 1.0
+          },
+          "alqurashi_se_benchmark": {
+            "rows": 10,
+            "positives": 5,
+            "synthetic_share": 1.0
+          },
+          "fredzhang_all_scam_spam_ar": {
+            "rows": 8,
+            "positives": 3,
+            "synthetic_share": 1.0
+          },
+          "etiaq_ar_spam_extra": {
+            "rows": 7,
+            "positives": 5,
+            "synthetic_share": 1.0
+          },
+          "hinglish_scam_text": {
+            "rows": 7,
+            "positives": 4,
+            "synthetic_share": 0.0
+          },
+          "scambench_ar_culture": {
+            "rows": 7,
+            "positives": 5,
+            "synthetic_share": 1.0
+          },
+          "hosam_ar_text_spam": {
+            "rows": 5,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "difraud_sms": {
+            "rows": 2,
+            "positives": 0,
+            "synthetic_share": 0.0
+          }
+        },
+        "by_channel": {
+          "email": {
+            "rows": 16459,
+            "positives": 7451,
+            "synthetic_share": 0.0523
+          },
+          "sms": {
+            "rows": 11238,
+            "positives": 3334,
+            "synthetic_share": 0.424
+          },
+          "social": {
+            "rows": 9117,
+            "positives": 2077,
+            "synthetic_share": 0.1543
+          },
+          "other": {
+            "rows": 2812,
+            "positives": 571,
+            "synthetic_share": 0.1949
+          },
+          "whatsapp": {
+            "rows": 330,
+            "positives": 217,
+            "synthetic_share": 1.0
+          }
+        }
+      }
+    }
+  }
+}

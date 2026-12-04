@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "version": "0.1.0",
+  "models": {
+    "url": null,
+    "message": null
+  },
+  "demo_mode": true,
+  "replay_mode": "always",
+  "live_lookups": false
+}

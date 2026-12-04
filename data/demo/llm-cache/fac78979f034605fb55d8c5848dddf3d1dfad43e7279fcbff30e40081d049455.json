@@ -1,0 +1,9 @@
+{
+  "key": "fac78979f034605fb55d8c5848dddf3d1dfad43e7279fcbff30e40081d049455",
+  "prompt_version": "ask-2026-11-10-v2",
+  "model": "gpt-6.1-sol",
+  "created_at": "2026-11-10T14:15:40.953Z",
+  "output": {
+    "text": "Suspicious. It asks for payment and card details, and pressures you to act within 2 hours. Do not open any link or share your card details or one-time code. You can report it with the Report button."
+  }
+}

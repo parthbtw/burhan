@@ -1,0 +1,62 @@
+# Node
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.pnpm-store/
+.vercel/
+playwright-report/
+test-results/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Data
+data/raw/
+# Rebuilt by burhan_engine.training.datasets (pnpm ml:data); the seeds in data/synthetic are committed.
+data/processed/
+
+# The Colab-trained transformer is hundreds of megabytes and lives in Google Drive (D-37).
+# pnpm ml:fetch-transformer copies it here, staging in a hidden sibling folder first.
+services/engine/burhan_engine/models/artifacts/transformer/
+services/engine/burhan_engine/models/artifacts/.transformer-*/
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# Google Drive and macOS artifacts
+.tmp.driveupload/
+Icon?
+!apps/web/public/icons/
+!apps/web/public/icons/**
+.DS_Store
+
+# Editors and logs
+.idea/
+.vscode/
+*.log
+
+# Local tooling
+.claude/
+apps/web/AGENTS.md
+apps/web/CLAUDE.md
+.taste-skill/
+data/interim/
+.env*
+!.env.example
+services/engine/.space-url

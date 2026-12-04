@@ -1,0 +1,1203 @@
+{
+  "model": "url_lgbm",
+  "version": "url-lgbm-2026-11-10",
+  "generated_at": "2026-11-10T08:20:24+04:00",
+  "generated_by": "evaluate",
+  "algorithm": "lightgbm",
+  "calibration": "isotonic",
+  "threshold": 0.393364,
+  "val": {
+    "n": 40000,
+    "positives": 20000,
+    "roc_auc": 0.8848,
+    "pr_auc": 0.9007,
+    "precision": 0.8093,
+    "recall": 0.7813,
+    "f1": 0.7951,
+    "accuracy": 0.7986,
+    "false_positive_rate": 0.1841,
+    "brier": 0.134,
+    "confusion_matrix": {
+      "tn": 16318,
+      "fp": 3682,
+      "fn": 4373,
+      "tp": 15627
+    }
+  },
+  "test": {
+    "n": 40000,
+    "positives": 20000,
+    "roc_auc": 0.8957,
+    "pr_auc": 0.9104,
+    "precision": 0.8161,
+    "recall": 0.8007,
+    "f1": 0.8084,
+    "accuracy": 0.8102,
+    "false_positive_rate": 0.1804,
+    "brier": 0.1274,
+    "confusion_matrix": {
+      "tn": 16392,
+      "fp": 3608,
+      "fn": 3985,
+      "tp": 16015
+    },
+    "by_kind": {
+      "domain": {
+        "n": 8486,
+        "positives": 4243,
+        "roc_auc": 0.8498,
+        "pr_auc": 0.8762,
+        "precision": 0.7988,
+        "recall": 0.7353,
+        "f1": 0.7657,
+        "accuracy": 0.775,
+        "false_positive_rate": 0.1852,
+        "brier": 0.1508,
+        "confusion_matrix": {
+          "tn": 3457,
+          "fp": 786,
+          "fn": 1123,
+          "tp": 3120
+        }
+      },
+      "url": {
+        "n": 31514,
+        "positives": 15757,
+        "roc_auc": 0.9062,
+        "pr_auc": 0.9186,
+        "precision": 0.8204,
+        "recall": 0.8184,
+        "f1": 0.8194,
+        "accuracy": 0.8196,
+        "false_positive_rate": 0.1791,
+        "brier": 0.1211,
+        "confusion_matrix": {
+          "tn": 12935,
+          "fp": 2822,
+          "fn": 2862,
+          "tp": 12895
+        }
+      }
+    },
+    "by_synthetic": {
+      "real": {
+        "n": 36406,
+        "positives": 16863,
+        "roc_auc": 0.8756,
+        "pr_auc": 0.8787,
+        "precision": 0.7818,
+        "recall": 0.7664,
+        "f1": 0.774,
+        "accuracy": 0.7927,
+        "false_positive_rate": 0.1846,
+        "brier": 0.1386,
+        "confusion_matrix": {
+          "tn": 15935,
+          "fp": 3608,
+          "fn": 3939,
+          "tp": 12924
+        }
+      },
+      "synthetic": {
+        "n": 3594,
+        "positives": 3137,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "precision": 1.0,
+        "recall": 0.9853,
+        "f1": 0.9926,
+        "accuracy": 0.9872,
+        "false_positive_rate": 0.0,
+        "brier": 0.0137,
+        "confusion_matrix": {
+          "tn": 457,
+          "fp": 0,
+          "fn": 46,
+          "tp": 3091
+        }
+      }
+    },
+    "by_source": {
+      "ealvaradob_urls": {
+        "n": 9139,
+        "positives": 2705,
+        "roc_auc": 0.8803,
+        "pr_auc": 0.8048,
+        "precision": 0.6301,
+        "recall": 0.7545,
+        "f1": 0.6867,
+        "accuracy": 0.7963,
+        "false_positive_rate": 0.1862,
+        "brier": 0.1268,
+        "confusion_matrix": {
+          "tn": 5236,
+          "fp": 1198,
+          "fn": 664,
+          "tp": 2041
+        }
+      },
+      "malicious_phish": {
+        "n": 1952,
+        "positives": 1937,
+        "roc_auc": 0.5307,
+        "pr_auc": 0.9947,
+        "precision": 0.9912,
+        "recall": 0.6391,
+        "f1": 0.7772,
+        "accuracy": 0.6363,
+        "false_positive_rate": 0.7333,
+        "brier": 0.2402,
+        "confusion_matrix": {
+          "tn": 4,
+          "fp": 11,
+          "fn": 699,
+          "tp": 1238
+        }
+      },
+      "mitake_phish_benign": {
+        "n": 4255,
+        "positives": 1994,
+        "roc_auc": 0.903,
+        "pr_auc": 0.9063,
+        "precision": 0.8092,
+        "recall": 0.8425,
+        "f1": 0.8256,
+        "accuracy": 0.8331,
+        "false_positive_rate": 0.1751,
+        "brier": 0.1229,
+        "confusion_matrix": {
+          "tn": 1865,
+          "fp": 396,
+          "fn": 314,
+          "tp": 1680
+        }
+      },
+      "openphish": {
+        "n": 7,
+        "positives": 7,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "false_positive_rate": null,
+        "brier": 0.0482,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 7
+        }
+      },
+      "phishing_database_domains": {
+        "n": 1544,
+        "positives": 1544,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.7435,
+        "f1": 0.8529,
+        "accuracy": 0.7435,
+        "false_positive_rate": null,
+        "brier": 0.1759,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 396,
+          "tp": 1148
+        }
+      },
+      "phishing_database_links": {
+        "n": 3105,
+        "positives": 3105,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.8116,
+        "f1": 0.896,
+        "accuracy": 0.8116,
+        "false_positive_rate": null,
+        "brier": 0.1505,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 585,
+          "tp": 2520
+        }
+      },
+      "phishtank": {
+        "n": 800,
+        "positives": 800,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.84,
+        "f1": 0.913,
+        "accuracy": 0.84,
+        "false_positive_rate": null,
+        "brier": 0.1321,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 128,
+          "tp": 672
+        }
+      },
+      "phreshphish": {
+        "n": 8854,
+        "positives": 2416,
+        "roc_auc": 0.9003,
+        "pr_auc": 0.8355,
+        "precision": 0.6147,
+        "recall": 0.815,
+        "f1": 0.7008,
+        "accuracy": 0.8101,
+        "false_positive_rate": 0.1917,
+        "brier": 0.1169,
+        "confusion_matrix": {
+          "tn": 5204,
+          "fp": 1234,
+          "fn": 447,
+          "tp": 1969
+        }
+      },
+      "pirocheto_phishing_url": {
+        "n": 728,
+        "positives": 321,
+        "roc_auc": 0.8692,
+        "pr_auc": 0.8575,
+        "precision": 0.7737,
+        "recall": 0.7882,
+        "f1": 0.7809,
+        "accuracy": 0.8049,
+        "false_positive_rate": 0.1818,
+        "brier": 0.1431,
+        "confusion_matrix": {
+          "tn": 333,
+          "fp": 74,
+          "fn": 68,
+          "tp": 253
+        }
+      },
+      "synthetic_lookalike": {
+        "n": 3137,
+        "positives": 3137,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.9853,
+        "f1": 0.9926,
+        "accuracy": 0.9853,
+        "false_positive_rate": null,
+        "brier": 0.0156,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 46,
+          "tp": 3091
+        }
+      },
+      "tranco": {
+        "n": 2012,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.7808,
+        "false_positive_rate": 0.2192,
+        "brier": 0.1386,
+        "confusion_matrix": {
+          "tn": 1571,
+          "fp": 441,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      "uae_official": {
+        "n": 40,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "accuracy": 1.0,
+        "false_positive_rate": 0.0,
+        "brier": 0.0,
+        "confusion_matrix": {
+          "tn": 40,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      "uae_official_paths": {
+        "n": 457,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "accuracy": 1.0,
+        "false_positive_rate": 0.0,
+        "brier": 0.0,
+        "confusion_matrix": {
+          "tn": 457,
+          "fp": 0,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      "uci_phiusiil": {
+        "n": 3970,
+        "positives": 2034,
+        "roc_auc": 0.8238,
+        "pr_auc": 0.8701,
+        "precision": 0.8461,
+        "recall": 0.6863,
+        "f1": 0.7579,
+        "accuracy": 0.7753,
+        "false_positive_rate": 0.1312,
+        "brier": 0.1597,
+        "confusion_matrix": {
+          "tn": 1682,
+          "fp": 254,
+          "fn": 638,
+          "tp": 1396
+        }
+      }
+    }
+  },
+  "test_hard": {
+    "n": 23331,
+    "positives": 20000,
+    "roc_auc": 0.8605,
+    "pr_auc": 0.9732,
+    "precision": 0.9531,
+    "recall": 0.8161,
+    "f1": 0.8793,
+    "accuracy": 0.8079,
+    "false_positive_rate": 0.2411,
+    "brier": 0.1547,
+    "confusion_matrix": {
+      "tn": 2528,
+      "fp": 803,
+      "fn": 3679,
+      "tp": 16321
+    },
+    "by_kind": {
+      "domain": {
+        "n": 4869,
+        "positives": 4096,
+        "roc_auc": 0.8801,
+        "pr_auc": 0.9739,
+        "precision": 0.9386,
+        "recall": 0.8728,
+        "f1": 0.9045,
+        "accuracy": 0.8449,
+        "false_positive_rate": 0.3027,
+        "brier": 0.1239,
+        "confusion_matrix": {
+          "tn": 539,
+          "fp": 234,
+          "fn": 521,
+          "tp": 3575
+        }
+      },
+      "url": {
+        "n": 18462,
+        "positives": 15904,
+        "roc_auc": 0.8602,
+        "pr_auc": 0.9738,
+        "precision": 0.9573,
+        "recall": 0.8014,
+        "f1": 0.8724,
+        "accuracy": 0.7981,
+        "false_positive_rate": 0.2224,
+        "brier": 0.1629,
+        "confusion_matrix": {
+          "tn": 1989,
+          "fp": 569,
+          "fn": 3158,
+          "tp": 12746
+        }
+      }
+    },
+    "by_synthetic": {
+      "real": {
+        "n": 23331,
+        "positives": 20000,
+        "roc_auc": 0.8605,
+        "pr_auc": 0.9732,
+        "precision": 0.9531,
+        "recall": 0.8161,
+        "f1": 0.8793,
+        "accuracy": 0.8079,
+        "false_positive_rate": 0.2411,
+        "brier": 0.1547,
+        "confusion_matrix": {
+          "tn": 2528,
+          "fp": 803,
+          "fn": 3679,
+          "tp": 16321
+        }
+      }
+    },
+    "by_source": {
+      "ealvaradob_urls": {
+        "n": 2870,
+        "positives": 1973,
+        "roc_auc": 0.8465,
+        "pr_auc": 0.9186,
+        "precision": 0.8954,
+        "recall": 0.742,
+        "f1": 0.8115,
+        "accuracy": 0.7631,
+        "false_positive_rate": 0.1906,
+        "brier": 0.1798,
+        "confusion_matrix": {
+          "tn": 726,
+          "fp": 171,
+          "fn": 509,
+          "tp": 1464
+        }
+      },
+      "malicious_phish": {
+        "n": 158,
+        "positives": 158,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.7089,
+        "f1": 0.8296,
+        "accuracy": 0.7089,
+        "false_positive_rate": null,
+        "brier": 0.2157,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 46,
+          "tp": 112
+        }
+      },
+      "mitake_phish_benign": {
+        "n": 1410,
+        "positives": 550,
+        "roc_auc": 0.8257,
+        "pr_auc": 0.7964,
+        "precision": 0.5678,
+        "recall": 0.8455,
+        "f1": 0.6793,
+        "accuracy": 0.6887,
+        "false_positive_rate": 0.4116,
+        "brier": 0.1855,
+        "confusion_matrix": {
+          "tn": 506,
+          "fp": 354,
+          "fn": 85,
+          "tp": 465
+        }
+      },
+      "openphish": {
+        "n": 3,
+        "positives": 3,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "false_positive_rate": null,
+        "brier": 0.07,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 3
+        }
+      },
+      "phishing_database_domains": {
+        "n": 4090,
+        "positives": 4090,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.8995,
+        "f1": 0.9471,
+        "accuracy": 0.8995,
+        "false_positive_rate": null,
+        "brier": 0.0951,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 411,
+          "tp": 3679
+        }
+      },
+      "phishing_database_links": {
+        "n": 6567,
+        "positives": 6567,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.8342,
+        "f1": 0.9096,
+        "accuracy": 0.8342,
+        "false_positive_rate": null,
+        "brier": 0.142,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 1089,
+          "tp": 5478
+        }
+      },
+      "phishtank": {
+        "n": 1158,
+        "positives": 1158,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 1.0,
+        "recall": 0.8238,
+        "f1": 0.9034,
+        "accuracy": 0.8238,
+        "false_positive_rate": null,
+        "brier": 0.1631,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 204,
+          "tp": 954
+        }
+      },
+      "phreshphish": {
+        "n": 5246,
+        "positives": 4378,
+        "roc_auc": 0.839,
+        "pr_auc": 0.9642,
+        "precision": 0.9546,
+        "recall": 0.7439,
+        "f1": 0.8362,
+        "accuracy": 0.7568,
+        "false_positive_rate": 0.1786,
+        "brier": 0.1978,
+        "confusion_matrix": {
+          "tn": 713,
+          "fp": 155,
+          "fn": 1121,
+          "tp": 3257
+        }
+      },
+      "pirocheto_phishing_url": {
+        "n": 87,
+        "positives": 53,
+        "roc_auc": 0.7508,
+        "pr_auc": 0.8515,
+        "precision": 0.7547,
+        "recall": 0.7547,
+        "f1": 0.7547,
+        "accuracy": 0.7011,
+        "false_positive_rate": 0.3824,
+        "brier": 0.2013,
+        "confusion_matrix": {
+          "tn": 21,
+          "fp": 13,
+          "fn": 13,
+          "tp": 40
+        }
+      },
+      "tranco": {
+        "n": 651,
+        "positives": 0,
+        "roc_auc": null,
+        "pr_auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": null,
+        "accuracy": 0.8402,
+        "false_positive_rate": 0.1598,
+        "brier": 0.1088,
+        "confusion_matrix": {
+          "tn": 547,
+          "fp": 104,
+          "fn": 0,
+          "tp": 0
+        }
+      },
+      "uci_phiusiil": {
+        "n": 1091,
+        "positives": 1070,
+        "roc_auc": 0.8894,
+        "pr_auc": 0.9975,
+        "precision": 0.9931,
+        "recall": 0.8121,
+        "f1": 0.8936,
+        "accuracy": 0.8103,
+        "false_positive_rate": 0.2857,
+        "brier": 0.1487,
+        "confusion_matrix": {
+          "tn": 15,
+          "fp": 6,
+          "fn": 201,
+          "tp": 869
+        }
+      }
+    }
+  },
+  "heldout_official_entities": {
+    "definition": "Test rows whose group is an official UAE entity with no rows in the training split: the entity's genuine domains and the look-alikes built from them.",
+    "group_count": 61,
+    "groups": [
+      "adcb.com",
+      "adcda.gov.ae",
+      "adgm.com",
+      "adm.gov.ae",
+      "adx.ae",
+      "afz.ae",
+      "ajmanbank.ae",
+      "ajmanded.ae",
+      "alhilalbank.ae",
+      "awqaf.gov.ae",
+      "bankofsharjah.com",
+      "cda.gov.ae",
+      "csc.gov.ae",
+      "dafz.ae",
+      "damanhealth.ae",
+      "dctabudhabi.ae",
+      "dewa.gov.ae",
+      "dfsa.ae",
+      "digitaldubai.ae",
+      "dm.gov.ae",
+      "dmcc.ae",
+      "dmt.gov.ae",
+      "dubaiairports.ae",
+      "dubaiculture.gov.ae",
+      "dubailand.gov.ae",
+      "dubaitrade.ae",
+      "economy.gov.ae",
+      "ehs.gov.ae",
+      "emirates.com",
+      "emiratespost.ae",
+      "etihadrail.ae",
+      "fanr.gov.ae",
+      "fscfuj.gov.ae",
+      "fujairahport.ae",
+      "fujairahtourism.ae",
+      "fujcci.ae",
+      "investbank.ae",
+      "jafza.ae",
+      "ku.ac.ae",
+      "mashreq.com",
+      "mashreqbank.com",
+      "mod.gov.ae",
+      "moec.gov.ae",
+      "mofa.gov.ae",
+      "mohesr.gov.ae",
+      "moi.gov.ae",
+      "moiat.gov.ae",
+      "moj.gov.ae",
+      "ncm.ae",
+      "ncm.gov.ae"
+    ],
+    "n": 3648,
+    "positives": 3137,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "precision": 1.0,
+    "recall": 0.9853,
+    "f1": 0.9926,
+    "accuracy": 0.9874,
+    "false_positive_rate": 0.0,
+    "brier": 0.0135,
+    "confusion_matrix": {
+      "tn": 511,
+      "fp": 0,
+      "fn": 46,
+      "tp": 3091
+    }
+  },
+  "benign_uae_commercial": {
+    "definition": "Benign val or test rows (not official) whose host ends in .ae or contains a UAE place name; flagged share at the chosen threshold.",
+    "val": {
+      "n": 100,
+      "flagged": 16,
+      "false_positive_rate": 0.16,
+      "mean_probability": 0.1875
+    },
+    "test": {
+      "n": 132,
+      "flagged": 21,
+      "false_positive_rate": 0.1591,
+      "mean_probability": 0.1815
+    }
+  },
+  "official_fpr": {
+    "n": 202,
+    "with_registry_feature": 0.0,
+    "leave_one_out": 0.2376,
+    "leave_one_out_flagged": [
+      "aadc.ae",
+      "abudhabi.ae",
+      "adcb.com",
+      "addc.ae",
+      "adgm.com",
+      "adib.ae",
+      "adq.ae",
+      "adx.ae",
+      "afz.ae",
+      "ajman.ae",
+      "ajmanchamber.ae",
+      "ajmanded.ae",
+      "dafz.ae",
+      "dctabudhabi.ae",
+      "dib.ae",
+      "difc.ae",
+      "difc.com",
+      "du.ae",
+      "dubai.ae",
+      "dubaisc.ae",
+      "dubaitrade.ae",
+      "eand.ae",
+      "eand.com",
+      "emirates.com",
+      "emiratesnbd.ae"
+    ],
+    "note": "with_registry_feature scores each official domain against the full official list, as the engine does. leave_one_out removes the domain from the list first: the honest model-only rate for a genuine domain the Registry does not know yet. The product does not depend on either, because a Registry match is Verified official by rule."
+  },
+  "feature_importance_top20": [
+    {
+      "feature": "tld_risk_group",
+      "share": 0.2419
+    },
+    {
+      "feature": "host_hyphen_count",
+      "share": 0.0788
+    },
+    {
+      "feature": "path_length",
+      "share": 0.0572
+    },
+    {
+      "feature": "keyword_path_count",
+      "share": 0.0525
+    },
+    {
+      "feature": "url_length",
+      "share": 0.0462
+    },
+    {
+      "feature": "label_nearest_jw",
+      "share": 0.046
+    },
+    {
+      "feature": "nearest_official_jw",
+      "share": 0.038
+    },
+    {
+      "feature": "host_length",
+      "share": 0.0357
+    },
+    {
+      "feature": "host_digit_count",
+      "share": 0.0338
+    },
+    {
+      "feature": "path_depth",
+      "share": 0.0331
+    },
+    {
+      "feature": "nearest_official_dl_norm",
+      "share": 0.0307
+    },
+    {
+      "feature": "label_vowel_ratio",
+      "share": 0.0248
+    },
+    {
+      "feature": "label_entropy",
+      "share": 0.0237
+    },
+    {
+      "feature": "subdomain_length",
+      "share": 0.0229
+    },
+    {
+      "feature": "path_risky_extension",
+      "share": 0.0199
+    },
+    {
+      "feature": "special_char_count",
+      "share": 0.0166
+    },
+    {
+      "feature": "label_nearest_dl",
+      "share": 0.0164
+    },
+    {
+      "feature": "keyword_host_count",
+      "share": 0.016
+    },
+    {
+      "feature": "label_length",
+      "share": 0.0153
+    },
+    {
+      "feature": "query_param_count",
+      "share": 0.0151
+    }
+  ],
+  "data": {
+    "manifest_sha256": "fa38053e09695c4ec73f4f253bfdfa40b13c3e1b871ee89d19632ae48ca80524",
+    "splits": {
+      "train": {
+        "rows": 320000,
+        "positives": 160000,
+        "negatives": 160000,
+        "synthetic_share": 0.0534,
+        "by_kind": {
+          "url": {
+            "rows": 252080,
+            "positives": 126040,
+            "synthetic_share": 0.0592
+          },
+          "domain": {
+            "rows": 67920,
+            "positives": 33960,
+            "synthetic_share": 0.032
+          }
+        },
+        "by_source": {
+          "ealvaradob_urls": {
+            "rows": 74820,
+            "positives": 22460,
+            "synthetic_share": 0.0
+          },
+          "phreshphish": {
+            "rows": 74683,
+            "positives": 22319,
+            "synthetic_share": 0.0
+          },
+          "mitake_phish_benign": {
+            "rows": 35484,
+            "positives": 16929,
+            "synthetic_share": 0.0
+          },
+          "uci_phiusiil": {
+            "rows": 33879,
+            "positives": 18298,
+            "synthetic_share": 0.0
+          },
+          "phishing_database_links": {
+            "rows": 25969,
+            "positives": 25969,
+            "synthetic_share": 0.0
+          },
+          "malicious_phish": {
+            "rows": 17729,
+            "positives": 17691,
+            "synthetic_share": 0.0
+          },
+          "tranco": {
+            "rows": 16161,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "synthetic_lookalike": {
+            "rows": 15496,
+            "positives": 15496,
+            "synthetic_share": 1.0
+          },
+          "phishing_database_domains": {
+            "rows": 12198,
+            "positives": 12198,
+            "synthetic_share": 0.0
+          },
+          "pirocheto_phishing_url": {
+            "rows": 5900,
+            "positives": 2703,
+            "synthetic_share": 0.0
+          },
+          "phishtank": {
+            "rows": 5830,
+            "positives": 5830,
+            "synthetic_share": 0.0
+          },
+          "uae_official_paths": {
+            "rows": 1603,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "uae_official": {
+            "rows": 141,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "openphish": {
+            "rows": 107,
+            "positives": 107,
+            "synthetic_share": 0.0
+          }
+        }
+      },
+      "val": {
+        "rows": 40000,
+        "positives": 20000,
+        "negatives": 20000,
+        "synthetic_share": 0.0609,
+        "by_kind": {
+          "url": {
+            "rows": 31490,
+            "positives": 15745,
+            "synthetic_share": 0.068
+          },
+          "domain": {
+            "rows": 8510,
+            "positives": 4255,
+            "synthetic_share": 0.0349
+          }
+        },
+        "by_source": {
+          "ealvaradob_urls": {
+            "rows": 9309,
+            "positives": 2733,
+            "synthetic_share": 0.0
+          },
+          "phreshphish": {
+            "rows": 9240,
+            "positives": 2659,
+            "synthetic_share": 0.0
+          },
+          "mitake_phish_benign": {
+            "rows": 4350,
+            "positives": 2110,
+            "synthetic_share": 0.0
+          },
+          "uci_phiusiil": {
+            "rows": 4215,
+            "positives": 2270,
+            "synthetic_share": 0.0
+          },
+          "phishing_database_links": {
+            "rows": 3239,
+            "positives": 3239,
+            "synthetic_share": 0.0
+          },
+          "synthetic_lookalike": {
+            "rows": 2203,
+            "positives": 2203,
+            "synthetic_share": 1.0
+          },
+          "malicious_phish": {
+            "rows": 2179,
+            "positives": 2176,
+            "synthetic_share": 0.0
+          },
+          "tranco": {
+            "rows": 1997,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "phishing_database_domains": {
+            "rows": 1531,
+            "positives": 1531,
+            "synthetic_share": 0.0
+          },
+          "phishtank": {
+            "rows": 778,
+            "positives": 778,
+            "synthetic_share": 0.0
+          },
+          "pirocheto_phishing_url": {
+            "rows": 692,
+            "positives": 290,
+            "synthetic_share": 0.0
+          },
+          "uae_official_paths": {
+            "rows": 235,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "uae_official": {
+            "rows": 21,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "openphish": {
+            "rows": 11,
+            "positives": 11,
+            "synthetic_share": 0.0
+          }
+        }
+      },
+      "test": {
+        "rows": 40000,
+        "positives": 20000,
+        "negatives": 20000,
+        "synthetic_share": 0.0898,
+        "by_kind": {
+          "url": {
+            "rows": 31514,
+            "positives": 15757,
+            "synthetic_share": 0.0969
+          },
+          "domain": {
+            "rows": 8486,
+            "positives": 4243,
+            "synthetic_share": 0.0635
+          }
+        },
+        "by_source": {
+          "ealvaradob_urls": {
+            "rows": 9139,
+            "positives": 2705,
+            "synthetic_share": 0.0
+          },
+          "phreshphish": {
+            "rows": 8854,
+            "positives": 2416,
+            "synthetic_share": 0.0
+          },
+          "mitake_phish_benign": {
+            "rows": 4255,
+            "positives": 1994,
+            "synthetic_share": 0.0
+          },
+          "uci_phiusiil": {
+            "rows": 3970,
+            "positives": 2034,
+            "synthetic_share": 0.0
+          },
+          "synthetic_lookalike": {
+            "rows": 3137,
+            "positives": 3137,
+            "synthetic_share": 1.0
+          },
+          "phishing_database_links": {
+            "rows": 3105,
+            "positives": 3105,
+            "synthetic_share": 0.0
+          },
+          "tranco": {
+            "rows": 2012,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "malicious_phish": {
+            "rows": 1952,
+            "positives": 1937,
+            "synthetic_share": 0.0
+          },
+          "phishing_database_domains": {
+            "rows": 1544,
+            "positives": 1544,
+            "synthetic_share": 0.0
+          },
+          "phishtank": {
+            "rows": 800,
+            "positives": 800,
+            "synthetic_share": 0.0
+          },
+          "pirocheto_phishing_url": {
+            "rows": 728,
+            "positives": 321,
+            "synthetic_share": 0.0
+          },
+          "uae_official_paths": {
+            "rows": 457,
+            "positives": 0,
+            "synthetic_share": 1.0
+          },
+          "uae_official": {
+            "rows": 40,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "openphish": {
+            "rows": 7,
+            "positives": 7,
+            "synthetic_share": 0.0
+          }
+        }
+      },
+      "test_hard": {
+        "rows": 23331,
+        "positives": 20000,
+        "negatives": 3331,
+        "synthetic_share": 0.0,
+        "by_kind": {
+          "url": {
+            "rows": 18462,
+            "positives": 15904,
+            "synthetic_share": 0.0
+          },
+          "domain": {
+            "rows": 4869,
+            "positives": 4096,
+            "synthetic_share": 0.0
+          }
+        },
+        "by_source": {
+          "phishing_database_links": {
+            "rows": 6567,
+            "positives": 6567,
+            "synthetic_share": 0.0
+          },
+          "phreshphish": {
+            "rows": 5246,
+            "positives": 4378,
+            "synthetic_share": 0.0
+          },
+          "phishing_database_domains": {
+            "rows": 4090,
+            "positives": 4090,
+            "synthetic_share": 0.0
+          },
+          "ealvaradob_urls": {
+            "rows": 2870,
+            "positives": 1973,
+            "synthetic_share": 0.0
+          },
+          "mitake_phish_benign": {
+            "rows": 1410,
+            "positives": 550,
+            "synthetic_share": 0.0
+          },
+          "phishtank": {
+            "rows": 1158,
+            "positives": 1158,
+            "synthetic_share": 0.0
+          },
+          "uci_phiusiil": {
+            "rows": 1091,
+            "positives": 1070,
+            "synthetic_share": 0.0
+          },
+          "tranco": {
+            "rows": 651,
+            "positives": 0,
+            "synthetic_share": 0.0
+          },
+          "malicious_phish": {
+            "rows": 158,
+            "positives": 158,
+            "synthetic_share": 0.0
+          },
+          "pirocheto_phishing_url": {
+            "rows": 87,
+            "positives": 53,
+            "synthetic_share": 0.0
+          },
+          "openphish": {
+            "rows": 3,
+            "positives": 3,
+            "synthetic_share": 0.0
+          }
+        }
+      }
+    }
+  }
+}

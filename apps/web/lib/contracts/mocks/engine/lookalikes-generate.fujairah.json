@@ -1,0 +1,30 @@
+{
+  "official_domain": "fujairah.ae",
+  "candidates": [
+    {
+      "candidate": "fujirah.ae",
+      "fuzzer": "omission",
+      "similarity": 0.94
+    },
+    {
+      "candidate": "fujairrah.ae",
+      "fuzzer": "repetition",
+      "similarity": 0.95
+    },
+    {
+      "candidate": "fujairah.com",
+      "fuzzer": "tld_swap",
+      "similarity": 0.9
+    },
+    {
+      "candidate": "fujairah-refund.com",
+      "fuzzer": "combosquat",
+      "similarity": 0.62
+    },
+    {
+      "candidate": "gov-fujairah.com",
+      "fuzzer": "gov_affix",
+      "similarity": 0.6
+    }
+  ]
+}

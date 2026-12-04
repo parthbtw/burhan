@@ -1,0 +1,39 @@
+{
+  "name": "burhan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm run \"/^dev:(web|engine)$/\"",
+    "dev:web": "pnpm --filter web dev",
+    "dev:engine": "cd services/engine && uv run uvicorn burhan_engine.main:app --reload --port 8000",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm --filter web typecheck",
+    "test": "pnpm --filter web test",
+    "test:engine": "cd services/engine && uv run ruff check . && uv run ruff format --check . && uv run pytest -q",
+    "test:e2e": "pnpm --filter web test:e2e",
+    "smoke": "node scripts/smoke.ts",
+    "format": "prettier --write .",
+    "check:dashes": "bash scripts/check-dashes.sh",
+    "ml:data": "cd services/engine && uv run python -m burhan_engine.training.datasets",
+    "ml:train": "cd services/engine && uv run python -m burhan_engine.training.train_url_model && uv run python -m burhan_engine.training.train_message_model",
+    "ml:eval": "cd services/engine && uv run python -m burhan_engine.training.evaluate",
+    "ml:fetch-transformer": "cd services/engine && uv run python -m burhan_engine.training.fetch_transformer",
+    "secrets:gen": "node scripts/gen-seal-key.ts",
+    "secrets:set": "node scripts/set-secret.ts",
+    "db:migrate": "node scripts/db-migrate.ts",
+    "db:seed": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./scripts/lib/web-hooks.mjs scripts/db-seed.ts",
+    "demo:reset": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./scripts/lib/web-hooks.mjs scripts/db-seed.ts --reset-demo",
+    "demo:safety": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./scripts/lib/web-hooks.mjs scripts/check-demo-safety.ts",
+    "vercel:env": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/vercel-env.ts",
+    "engine:space": "cd services/engine && uv run --with huggingface_hub python ../../scripts/hf-space.py"
+  },
+  "devDependencies": {
+    "prettier": "^3"
+  }
+}
