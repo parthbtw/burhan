@@ -27,6 +27,7 @@
   <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square" alt="LightGBM">
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"></a>
 </p>
 
 <p align="center">
@@ -247,6 +248,10 @@ scripts/             seeding, smoke test, demo safety checks
 - **Privacy first.** Checks store no message text, reports are anonymous by default, and no full message text is ever logged.
 - **Honest about the demo.** Every partner, person, phone number, IBAN and server in the demo is fictional and labelled simulated. Demo IBANs fail the checksum on purpose, demo IPs come from documentation ranges, and demo look-alike domains are verified to be unregistered by a repeatable safety script. No real takedown request is ever sent.
 - **Honest about the models.** Metrics, synthetic data shares and known weak spots are published in the model and dataset cards.
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ---
 
